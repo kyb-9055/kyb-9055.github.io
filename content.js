@@ -1,0 +1,145 @@
+/*
+ * 포트폴리오 콘텐츠 — 이 파일만 수정하면 세 언어에 반영됩니다.
+ * ko: 한국어 / en: 영어 / ja: 일본어
+ * 프로젝트 추가: projects의 항목을 복사하고 고유한 id를 지정하세요.
+ * 실제 프로젝트로 바꾸면 sample: false로 설정하세요.
+ * links 예시: [{ label: { ko: '플레이', en: 'Play', ja: 'プレイ' }, url: 'https://...' }]
+ * 문서 링크: url에 PDF 경로('./assets/documents/design.pdf')나 공개 URL을 넣으세요.
+ */
+window.PORTFOLIO = {
+  defaultLanguage: 'ko',
+  ui: {
+    ko: {
+      pageTitle: 'kyb-9055 — 게임과 기획 포트폴리오', description: 'kyb-9055의 게임 개발, 게임 기획, 그리고 그 과정의 기록을 모은 포트폴리오입니다.',
+      skip: '본문으로 건너뛰기', eyebrow: '독립적인 생각, 플레이 가능한 이야기',
+      intro: '게임을 만들고, 경험을 설계합니다.\n작은 아이디어가 하나의 세계가 되기까지의 기록.',
+      navGames: '게임', navDesign: '기획과 기록', navAbout: '소개와 경력',
+      sampleNotice: '현재 작품과 경력은 레이아웃 확인을 위한 예시입니다. 실제 작업물로 채워질 예정입니다.',
+      gamesTitle: '만든 게임들', gamesAside: '아이디어를 플레이로', designTitle: '기획과 기록', designAside: '플레이 뒤에 있는 생각들', designIntro: '무엇을 만들고, 왜 그렇게 만드는지.\n게임의 규칙과 경험을 고민한 문서들을 모았습니다.',
+      aboutTitle: '만드는 사람', hello: '안녕하세요,', helloEnding: '입니다.',
+      aboutCopy: '플레이하는 즐거움과 만드는 즐거움 사이에서.\n직접 개발한 게임과 기획, 그리고 배운 것들을 이곳에 차곡차곡 쌓아갑니다.',
+      experienceTitle: '경력과 발자취', experienceNote: '실제 소속, 활동 기간, 담당 업무로 교체할 예시입니다.',
+      detailEyebrow: '작업 노트', close: '닫기', sample: '예시 프로젝트', sampleDoc: '예시 문서', sampleExperience: '예시',
+      projectDetail: '프로젝트 살펴보기', readDocument: '문서 읽기', openDocument: '원본 문서 열기 ↗', role: '담당 역할', tools: '사용 기술', platform: '플랫폼',
+      sampleDetail: '이 프로젝트는 포트폴리오 레이아웃을 위한 가상 예시입니다. 제목, 설명, 역할, 이미지와 링크를 실제 작업물로 교체하세요.',
+      sampleDocumentDetail: '이 문서는 구성 확인을 위한 예시입니다. 실제 기획 내용이나 PDF 링크로 교체할 수 있습니다.',
+      languageChanged: '언어가 한국어로 변경되었습니다.', artwork: '프로젝트 콘셉트 이미지', workNotes: '기획과 개발 노트', navLabel: '포트폴리오 섹션', home: 'kyb-9055 홈'
+    },
+    en: {
+      pageTitle: 'kyb-9055 — Games & Design Portfolio', description: 'A collection of games, design documents, and creative experiments by kyb-9055.',
+      skip: 'Skip to content', eyebrow: 'Independent ideas. Playable stories.',
+      intro: 'Making games. Designing experiences.\nA record of small ideas becoming worlds of their own.',
+      navGames: 'Games', navDesign: 'Design & notes', navAbout: 'About & experience',
+      sampleNotice: 'Projects and experience are examples for this layout. Real work will find its home here soon.',
+      gamesTitle: 'Selected games', gamesAside: 'FROM IDEAS TO PLAY', designTitle: 'Design & notes', designAside: 'THE THINKING BEHIND THE PLAY', designIntro: 'What to make, and why to make it.\nA collection of thoughts on game rules and player experiences.',
+      aboutTitle: 'Behind the games', hello: 'Hello, I’m', helloEnding: '.',
+      aboutCopy: 'Somewhere between the joy of playing and the joy of making.\nThis is a growing collection of my games, designs, and things learned along the way.',
+      experienceTitle: 'EXPERIENCE & MILESTONES', experienceNote: 'Example entries to replace with actual teams, dates, and responsibilities.',
+      detailEyebrow: 'PROJECT NOTES', close: 'Close', sample: 'Sample project', sampleDoc: 'Sample document', sampleExperience: 'Sample',
+      projectDetail: 'Explore project', readDocument: 'Read document', openDocument: 'Open original document ↗', role: 'Role', tools: 'Tools', platform: 'Platform',
+      sampleDetail: 'This is a fictional project for the portfolio layout. Replace the title, description, role, artwork, and links with your own work.',
+      sampleDocumentDetail: 'This document is a layout example. Replace it with your design notes or a link to a PDF.',
+      languageChanged: 'Language changed to English.', artwork: 'project concept artwork', workNotes: 'DESIGN & DEVELOPMENT NOTES', navLabel: 'Portfolio sections', home: 'kyb-9055 home'
+    },
+    ja: {
+      pageTitle: 'kyb-9055 — ゲーム・企画ポートフォリオ', description: 'kyb-9055のゲーム開発、ゲーム企画、そして制作過程の記録を集めたポートフォリオです。',
+      skip: '本文へスキップ', eyebrow: '自由な発想から、遊べる物語へ。',
+      intro: 'ゲームをつくり、体験をデザインする。\n小さなアイデアが、ひとつの世界になるまでの記録。',
+      navGames: 'ゲーム', navDesign: '企画と記録', navAbout: '自己紹介・経歴',
+      sampleNotice: '掲載中の作品・経歴はレイアウト確認用のサンプルです。今後、実際の内容に更新する予定です。',
+      gamesTitle: 'つくったゲーム', gamesAside: 'アイデアを遊びに', designTitle: '企画と記録', designAside: '遊びの裏側にある考え', designIntro: '何をつくるか、なぜそうするのか。\nゲームのルールと体験について考えた記録です。',
+      aboutTitle: 'つくる人', hello: 'こんにちは、', helloEnding: 'です。',
+      aboutCopy: '遊ぶ楽しさと、つくる楽しさのあいだで。\n開発したゲームや企画、そこから学んだことを少しずつ積み重ねています。',
+      experienceTitle: '経歴とこれまでの歩み', experienceNote: '実際の所属・活動期間・担当業務に置き換えるためのサンプルです。',
+      detailEyebrow: '制作ノート', close: '閉じる', sample: 'サンプル作品', sampleDoc: 'サンプル文書', sampleExperience: 'サンプル',
+      projectDetail: 'プロジェクトを見る', readDocument: '文書を読む', openDocument: '元の文書を開く ↗', role: '担当', tools: '使用技術', platform: 'プラットフォーム',
+      sampleDetail: 'このプロジェクトはレイアウト用の架空のサンプルです。タイトル、説明、担当、画像、リンクを実際の作品に置き換えてください。',
+      sampleDocumentDetail: 'この文書は構成確認用のサンプルです。実際の企画内容やPDFへのリンクに置き換えられます。',
+      languageChanged: '言語を日本語に変更しました。', artwork: 'コンセプト画像', workNotes: '企画・開発ノート', navLabel: 'ポートフォリオのセクション', home: 'kyb-9055 ホーム'
+    }
+  },
+  projects: [
+    {
+      id: 'the-last-light', sample: true, number: '01', image: './assets/last-light.svg', year: '20XX',
+      title: 'The Last Light',
+      subtitle: { ko: '어둠 속에서 발견하는 작은 빛', en: 'A small light in a world gone quiet.', ja: '暗闇の中で見つける、小さな光。' },
+      genre: { ko: '퍼즐 어드벤처', en: 'Puzzle adventure', ja: 'パズルアドベンチャー' },
+      description: { ko: '불이 꺼진 숲에 홀로 남은 등대지기.\n작은 등불 하나로 길을 밝히고, 잊힌 세계의 조각들을 이어가는 2D 퍼즐 어드벤처입니다.', en: 'A lone keeper in a forest without light.\nCarry a little lantern, uncover forgotten paths, and piece together a quiet world in this 2D puzzle adventure.', ja: '光を失った森に、ひとり残された灯台守。\n小さなランタンで道を照らし、忘れられた世界のかけらをつなぐ2Dパズルアドベンチャーです。' },
+      role: { ko: '게임 기획 · 프로그래밍', en: 'Game design · Programming', ja: 'ゲーム企画・プログラミング' },
+      tools: ['Unity', 'C#'], platform: 'PC',
+      links: [],
+      notes: [
+        { heading: { ko: '핵심 경험', en: 'Core experience', ja: 'コア体験' }, body: { ko: '빛이 닿는 곳에서만 나타나는 길을 탐색합니다. 제한된 빛의 범위로 플레이어가 호기심과 불안 사이를 오가도록 설계한 예시입니다.', en: 'Explore paths that appear only in the light. A limited lantern radius creates a rhythm between curiosity and uncertainty in this example concept.', ja: '光が届く場所にだけ現れる道を探索します。限られた照明範囲によって、好奇心と不安が交互に生まれる体験を想定しています。' } },
+        { heading: { ko: '개발 포인트', en: 'Development focus', ja: '開発のポイント' }, body: { ko: '빛과 그림자를 활용한 퍼즐, 상호작용 시스템, 단계별 레벨 구성을 설명하는 공간입니다. 실제 구현 내용과 본인의 기여를 작성하세요.', en: 'A place to describe light-and-shadow puzzles, an interaction system, and level progression. Replace this with your actual implementation and contributions.', ja: '光と影を使ったパズル、インタラクション、段階的なレベル構成を説明する欄です。実際の実装内容や担当部分を記入してください。' } }
+      ]
+    },
+    {
+      id: 'small-orbit', sample: true, number: '02', image: './assets/small-orbit.svg', year: '20XX', title: 'Small Orbit',
+      subtitle: { ko: '작은 행성, 무한한 가능성', en: 'A tiny planet. A universe of possibilities.', ja: '小さな惑星、無限の可能性。' },
+      genre: { ko: '시뮬레이션 · 전략', en: 'Simulation · Strategy', ja: 'シミュレーション・戦略' },
+      description: { ko: '나만의 궤도 위에 작은 생태계를 만들어 보세요.\n한정된 자원과 공간 속에서 균형을 찾아가는 작은 행성 시뮬레이션입니다.', en: 'Build a small ecosystem in an orbit of your own.\nFind a balance between limited resources and space in this miniature planet simulation.', ja: '自分だけの軌道に、小さな生態系をつくろう。\n限られた資源と空間の中でバランスを探す、小さな惑星のシミュレーションです。' },
+      role: { ko: '시스템 기획 · 프로그래밍', en: 'Systems design · Programming', ja: 'システム企画・プログラミング' },
+      tools: ['Godot', 'GDScript'], platform: 'PC / Web', links: [],
+      notes: [
+        { heading: { ko: '핵심 시스템', en: 'Core systems', ja: 'コアシステム' }, body: { ko: '탐사, 건설, 자원 생산이 하나의 순환을 이루는 예시입니다. 각 행동이 생태계에 미치는 영향을 이해하기 쉬운 피드백으로 전달합니다.', en: 'An example of exploration, construction, and production forming one connected loop. Clear feedback helps players understand how their decisions affect the ecosystem.', ja: '探索、建設、資源生産がひとつの循環を生むサンプルです。行動が生態系に与える影響を、わかりやすいフィードバックで伝えます。' } },
+        { heading: { ko: '설계와 검증', en: 'Design and iteration', ja: '設計と検証' }, body: { ko: '실제 프로젝트의 밸런스 조정 과정, 테스트에서 발견한 문제, 개선한 내용을 기록하세요.', en: 'Document the balancing process, problems discovered in playtests, and improvements made in your real project.', ja: '実際の作品のバランス調整、テストで見つかった課題、改善内容を記録してください。' } }
+      ]
+    },
+    {
+      id: 'between-pages', sample: true, number: '03', image: './assets/between-pages.svg', year: '20XX', title: 'Between Pages',
+      subtitle: { ko: '책장을 넘기면 시작되는 이야기', en: 'Every page is a place to begin.', ja: 'ページをめくると、物語が始まる。' },
+      genre: { ko: '내러티브 · 탐험', en: 'Narrative · Exploration', ja: 'ナラティブ・探索' },
+      description: { ko: '오래된 서점에 남겨진 편지 한 장.\n책 속의 단서를 모아 누군가의 미완성 이야기를 완성하는 내러티브 탐험 게임입니다.', en: 'A letter left behind in an old bookshop.\nCollect clues between the pages and finish someone’s unfinished story in this narrative exploration game.', ja: '古い書店に残された一通の手紙。\n本の中の手がかりを集め、誰かの未完の物語を紡ぐナラティブ探索ゲームです。' },
+      role: { ko: '내러티브 기획 · 개발', en: 'Narrative design · Development', ja: 'ナラティブ企画・開発' },
+      tools: ['Unity', 'C#'], platform: 'PC', links: [],
+      notes: [
+        { heading: { ko: '이야기의 구조', en: 'Story structure', ja: '物語の構成' }, body: { ko: '공간 탐색과 대화의 선택지를 통해 이야기가 조금씩 드러나는 구조입니다. 실제 시나리오의 분기, 대화 시스템과 연출 의도를 설명해 보세요.', en: 'A story revealed through exploration and dialogue choices. Describe the branching structure, dialogue system, and narrative intent of your actual project here.', ja: '探索と会話の選択肢を通じて、少しずつ物語が明らかになる構成です。実際の分岐、会話システム、演出意図を説明してください。' } },
+        { heading: { ko: '만들며 배운 것', en: 'Lessons learned', ja: '制作から学んだこと' }, body: { ko: '플레이어의 선택에 의미를 부여하기 위해 어떤 방법을 시도했는지, 테스트 결과 무엇을 바꿨는지 적어 보세요.', en: 'Reflect on how you made player choices meaningful and what changed after testing.', ja: 'プレイヤーの選択に意味を持たせる工夫や、テスト後に変更した点を振り返る欄です。' } }
+      ]
+    },
+    {
+      id: 'one-more-delivery', sample: true, number: '04', image: './assets/delivery.svg', year: '20XX', title: 'One More Delivery',
+      subtitle: { ko: '오늘의 마지막 배달, 아마도', en: 'One last delivery. Probably.', ja: '今日最後の配達。たぶん。' },
+      genre: { ko: '아케이드 · 타임 어택', en: 'Arcade · Time attack', ja: 'アーケード・タイムアタック' },
+      description: { ko: '잠들지 않는 도시의 자전거 배달부가 되어 보세요.\n복잡한 골목을 누비며 제한 시간 안에 소포를 전달하는 경쾌한 아케이드 게임입니다.', en: 'Ride through a city that never sleeps.\nWeave through busy streets and deliver parcels before time runs out in this playful arcade game.', ja: '眠らない街の自転車配達員になろう。\n入り組んだ路地を走り抜け、制限時間内に荷物を届ける軽快なアーケードゲームです。' },
+      role: { ko: '게임 기획 · 개발', en: 'Game design · Development', ja: 'ゲーム企画・開発' },
+      tools: ['Godot', 'GDScript'], platform: 'Web', links: [],
+      notes: [
+        { heading: { ko: '플레이의 리듬', en: 'The rhythm of play', ja: 'プレイのリズム' }, body: { ko: '짧은 플레이 안에 경로 선택, 장애물 회피, 배달 성공의 보상을 담은 예시입니다. 실제 조작 방식과 점수 시스템을 이곳에 소개하세요.', en: 'Short runs combine route choices, obstacle avoidance, and rewarding deliveries. Introduce your actual controls and scoring system here.', ja: '短いプレイにルート選択、障害物回避、配達成功の達成感を詰めたサンプルです。実際の操作やスコアシステムを紹介してください。' } },
+        { heading: { ko: '프로토타입에서 완성까지', en: 'From prototype to release', ja: '試作から完成まで' }, body: { ko: '짧은 개발 기간의 우선순위, 팀 내 협업 방식, 플레이 테스트를 통한 개선 과정을 기록하세요.', en: 'Describe development priorities, team collaboration, and improvements informed by playtesting.', ja: '開発期間中の優先順位、チームでの協力、プレイテストを通じた改善を記録してください。' } }
+      ]
+    }
+  ],
+  documents: [
+    { id: 'game-design', sample: true, number: '01', type: 'GAME DESIGN', url: '',
+      title: { ko: '하나의 아이디어를 게임으로', en: 'From an idea to a game', ja: 'ひとつのアイデアをゲームに' },
+      description: { ko: '게임 콘셉트 · 핵심 플레이 · 시스템 설계', en: 'Game concept · Core loop · System design', ja: 'コンセプト・コアループ・システム設計' },
+      sections: [
+        { heading: { ko: '01. 게임의 한 문장', en: '01. The one-sentence pitch', ja: '01. ゲームを一文で' }, body: { ko: '“작은 등불로 잊힌 숲의 길을 밝혀가는 퍼즐 어드벤처.” 게임의 핵심 경험을 한 문장으로 정리하는 예시입니다. 장르보다 플레이어가 하게 될 행동에 초점을 맞춥니다.', en: '“A puzzle adventure about lighting forgotten forest paths with a little lantern.” This example pitch focuses on what the player does, rather than the genre alone.', ja: '「小さなランタンで忘れられた森の道を照らすパズルアドベンチャー」。ジャンルだけでなく、プレイヤーの行動を軸にコア体験を一文で表す例です。' } },
+        { heading: { ko: '02. 핵심 플레이 루프', en: '02. The core loop', ja: '02. コアループ' }, body: { ko: '탐색 → 단서 발견 → 빛을 활용한 퍼즐 → 새로운 길. 이 순환이 게임 전체에서 어떻게 확장되는지, 각 단계가 어떤 감정을 만드는지 설명합니다.', en: 'Explore → discover a clue → solve a light puzzle → reveal a new path. Explain how this loop develops throughout the game and what each step makes the player feel.', ja: '探索 → 手がかりの発見 → 光のパズル → 新しい道。それぞれの段階が生む感情と、ゲーム全体で循環がどう発展するかを説明します。' } },
+        { heading: { ko: '03. 검증할 질문', en: '03. Questions to test', ja: '03. 検証したい問い' }, body: { ko: '플레이어는 설명 없이 빛의 규칙을 이해하는가? 다음 목표를 스스로 찾는가? 반복 플레이에서 새로운 선택이 생기는가? 실제 테스트 결과를 함께 기록하세요.', en: 'Do players understand the light rules without instructions? Can they find the next goal? Do repeated attempts create new choices? Add actual playtest observations here.', ja: '説明なしで光のルールが伝わるか？ 次の目標を自力で見つけられるか？ 繰り返し遊ぶことで新しい選択が生まれるか？ 実際のテスト結果も記録してください。' } }
+      ]
+    },
+    { id: 'level-design', sample: true, number: '02', type: 'LEVEL DESIGN', url: '',
+      title: { ko: '설명하지 않고 알려주기', en: 'Teaching without telling', ja: '説明せずに伝える' },
+      description: { ko: '레벨 흐름 · 난이도 곡선 · 튜토리얼', en: 'Level flow · Difficulty curve · Tutorial', ja: 'レベルの流れ・難易度曲線・チュートリアル' },
+      sections: [
+        { heading: { ko: '01. 안전한 첫 경험', en: '01. A safe first encounter', ja: '01. 安全な最初の体験' }, body: { ko: '실패의 부담 없이 핵심 조작을 시도할 수 있는 공간을 설계합니다. 실제 레벨 이미지, 동선, 플레이어의 시선을 유도하는 장치를 여기에 설명하세요.', en: 'Design a space where players can try the main mechanic without the cost of failure. Add real level images, routes, and visual guidance here.', ja: '失敗の負担なく基本操作を試せる空間を設計します。実際のレベル画像、動線、視線誘導の工夫をここに説明してください。' } },
+        { heading: { ko: '02. 익숙함 위에 새로운 규칙', en: '02. Building on familiarity', ja: '02. 慣れの上に新しいルールを' }, body: { ko: '소개 → 연습 → 변형 → 조합의 순서로 도전을 확장하는 예시입니다. 각 구간에서 기대하는 플레이어의 이해와 실제 반응을 비교합니다.', en: 'An example progression: introduce → practice → vary → combine. Compare the understanding you expect at each stage with actual player reactions.', ja: '導入 → 練習 → 変化 → 組み合わせの順で課題を広げる例です。各段階で期待する理解と、実際の反応を比較します。' } }
+      ]
+    },
+    { id: 'postmortem', sample: true, number: '03', type: 'POST-MORTEM', url: '',
+      title: { ko: '만들고 나서 알게 된 것들', en: 'Things learned along the way', ja: 'つくってみて、わかったこと' },
+      description: { ko: '개발 회고 · 플레이 테스트 · 배운 점', en: 'Reflection · Playtesting · Lessons learned', ja: '開発の振り返り・プレイテスト・学び' },
+      sections: [
+        { heading: { ko: '01. 잘된 점과 아쉬운 점', en: '01. What worked and what didn’t', ja: '01. うまくいったこと、課題' }, body: { ko: '목표와 실제 결과를 비교해 프로젝트를 돌아봅니다. 관찰한 사실, 그 원인, 다음에 시도할 방법을 구분해 구체적인 사례로 기록하세요.', en: 'Compare your goals with the actual outcome. Record concrete examples, separating observations, likely causes, and what you would try next.', ja: '目標と実際の成果を比較して振り返ります。観察した事実、原因、次に試したい方法を分け、具体例とともに記録してください。' } },
+        { heading: { ko: '02. 다음 프로젝트에 가져갈 것', en: '02. What comes next', ja: '02. 次の作品に活かすこと' }, body: { ko: '더 빠르게 검증할 가설, 유지할 협업 방식, 바꾸고 싶은 개발 습관을 작성합니다. 결과물뿐 아니라 성장 과정이 드러나는 문서로 완성하세요.', en: 'List assumptions to validate earlier, collaboration habits to keep, and processes to change. Show your growth alongside the finished work.', ja: '早期に検証すべき仮説、続けたい協力方法、変えたい開発習慣をまとめます。成果物だけでなく、成長の過程も伝えてください。' } }
+      ]
+    }
+  ],
+  experience: [
+    { period: '20XX — 20XX', sample: true, title: { ko: '팀 프로젝트 / 스튜디오', en: 'Team project / Studio', ja: 'チーム制作 / スタジオ' }, role: { ko: '게임 개발 · 기획', en: 'Game development · Design', ja: 'ゲーム開発・企画' }, description: { ko: '소속과 담당 업무, 참여한 프로젝트와 기여 내용을 적는 공간입니다.', en: 'Add your team, responsibilities, projects, and contributions here.', ja: '所属、担当業務、参加作品、貢献した内容を記入する欄です。' } },
+    { period: '20XX — 20XX', sample: true, title: { ko: '개인 프로젝트 / 게임잼', en: 'Personal projects / Game jams', ja: '個人制作 / ゲームジャム' }, role: { ko: '기획부터 프로토타이핑까지', en: 'From concept to prototype', ja: '企画からプロトタイプまで' }, description: { ko: '개인 개발, 게임잼, 교육 등 실제 활동과 그 과정에서 얻은 경험을 소개하세요.', en: 'Introduce your independent work, game jams, education, and what you learned.', ja: '個人開発、ゲームジャム、学習などの実際の活動と、そこから得た経験を紹介してください。' } }
+  ]
+};
+

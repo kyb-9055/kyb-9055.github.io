@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f4ee">
+    <meta name="description" content="kyb-9055의 게임 개발, 게임 기획, 그리고 그 과정의 기록을 모은 포트폴리오입니다.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="kyb-9055 — 기획과 기록">
+    <meta property="og:description" content="게임과 기획, 그리고 만드는 사람의 이야기.">
+    <meta property="og:url" content="https://kyb-9055.github.io/design.html">
+    <title>kyb-9055 — 기획과 기록</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./content.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="design">
+    <a class="skip-link" href="#main" data-i18n="skip">본문으로 건너뛰기</a>
+    <div class="site-shell">
+      <header class="site-header" id="top">
+        <a class="brand" href="./index.html" aria-label="kyb-9055 home" data-page-link="games">
+          <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h8v4h4v4h4v8h-4v4h-4v-4H8v4H4v-4H0v-8h4V6h4zm0 8v4H4v4h4v-4h4v-4zm8 0v4h4v-4z"/></svg>
+          <span>kyb-9055<span class="brand-dot">.</span></span>
+        </a>
+        <div class="language-switch" role="group" aria-label="Language / 언어 / 言語">
+          <button type="button" data-lang="ko" lang="ko" aria-pressed="true">한국어</button><span aria-hidden="true">/</span>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button><span aria-hidden="true">/</span>
+          <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+        </div>
+      </header>
+
+      <main id="main">
+        <section class="intro" aria-labelledby="intro-title">
+          <p class="eyebrow" data-i18n="eyebrow">독립적인 생각, 플레이 가능한 이야기</p>
+          <h1 id="intro-title">GAMES <span class="ampersand">&</span> THINGS<br><span class="byline">BY <span>KYB-9055</span></span></h1>
+          <p class="intro-copy" data-i18n="intro">게임을 만들고, 경험을 설계합니다.<br>작은 아이디어가 하나의 세계가 되기까지의 기록.</p>
+        </section>
+
+        <nav class="section-nav" aria-label="Portfolio sections">
+          <div class="nav-links">
+            <a href="./index.html" data-page-link="games"><span class="nav-index">01</span><span data-i18n="navGames">게임</span></a>
+            <a href="./design.html" data-page-link="design" class="active" aria-current="page"><span class="nav-index">02</span><span data-i18n="navDesign">기획과 기록</span></a>
+            <a href="./about.html" data-page-link="about"><span class="nav-index">03</span><span data-i18n="navAbout">소개와 경력</span></a>
+          </div>
+          <a class="github-link" href="https://github.com/kyb-9055" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </nav>
+
+        <div class="sample-notice"><span class="notice-dot" aria-hidden="true"></span><p data-i18n="sampleNotice">현재 작품과 경력은 레이아웃 확인을 위한 예시입니다. 실제 작업물로 채워질 예정입니다.</p></div>
+
+        <section id="design" class="portfolio-section" aria-labelledby="design-title">
+          <div class="section-heading"><div><span class="section-number">02 /</span><h2 id="design-title" data-i18n="designTitle">기획과 기록</h2></div><span class="section-aside" data-i18n="designAside">플레이 뒤에 있는 생각들</span></div>
+          <p class="section-description" data-i18n="designIntro">무엇을 만들고, 왜 그렇게 만드는지.<br>게임의 규칙과 경험을 고민한 문서들을 모았습니다.</p>
+          <div id="documents-list" class="documents-list"></div>
+        </section>
+
+      </main>
+    </div>
+    <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-top"><span class="edition" data-i18n="detailEyebrow">작업 노트</span><button type="button" class="dialog-close" data-i18n-aria="close" aria-label="닫기">×</button></div><div id="dialog-content"></div></dialog>
+    <div id="announcements" class="sr-only" role="status" aria-live="polite"></div>
+    <noscript><div class="noscript-message">작품 목록과 언어 전환을 보려면 JavaScript를 활성화해 주세요. / Enable JavaScript to view the portfolio. / JavaScriptを有効にしてください。 <a href="https://github.com/kyb-9055">GitHub</a></div></noscript>
+  </body>
+</html>
+

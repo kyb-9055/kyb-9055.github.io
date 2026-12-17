@@ -1,0 +1,169 @@
+(() => {
+  'use strict';
+  const data = window.PORTFOLIO;
+  const languages = ['ko', 'en', 'ja'];
+  const storageKey = 'kyb-9055-language';
+  const pages = {
+    games: { file: 'index.html', titleKey: 'navGames', items: data.projects, render: renderProjects },
+    design: { file: 'design.html', titleKey: 'navDesign', items: data.documents, render: renderDocuments },
+    about: { file: 'about.html', titleKey: 'navAbout', items: data.experience, render: renderExperience }
+  };
+  const pageId = document.body.dataset.page;
+  const page = pages[pageId] || pages.games;
+  const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+  const localized = (value, lang) => typeof value === 'string' ? value : value?.[lang] ?? value?.[data.defaultLanguage] ?? '';
+  const safeUrl = value => {
+    if (typeof value !== 'string' || !value.trim()) return '';
+    try {
+      const url = new URL(value, location.href);
+      if (['https:', 'http:'].includes(url.protocol)) return url.href;
+      // Relative local assets also work when opening index.html directly.
+      if (url.protocol === 'file:' && /^\.\//.test(value)) return value;
+    } catch { /* Invalid links are intentionally not rendered. */ }
+    return '';
+  };
+  let savedLanguage;
+  try { savedLanguage = localStorage.getItem(storageKey); } catch { /* Storage can be unavailable in private or local-file contexts. */ }
+  const urlLanguage = new URLSearchParams(location.search).get('lang');
+  let language = languages.includes(urlLanguage) ? urlLanguage : languages.includes(savedLanguage) ? savedLanguage : data.defaultLanguage;
+  let currentDetail = null;
+  const dialog = document.querySelector('#detail-dialog');
+  const tr = key => data.ui[language][key];
+  const loc = value => localized(value, language);
+  const externalLink = (url, label, className = 'text-link') => {
+    const href = safeUrl(url);
+    return href ? `<a class="${className}" href="${escape(href)}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>` : '';
+  };
+
+  function renderProjects() {
+    document.querySelector('#projects-list').innerHTML = data.projects.map(project => `
+      <article class="project" id="project-${escape(project.id)}">
+        <div class="project-info">
+          <div class="project-meta"><span class="project-number">${escape(project.number)}</span><span class="meta-dot" aria-hidden="true"></span><span>${escape(loc(project.genre))}</span></div>
+          <h3>${escape(loc(project.title))}</h3>
+          <p class="project-subtitle">${escape(loc(project.subtitle))}</p>
+          <p class="project-description">${escape(loc(project.description))}</p>
+          <p class="project-role">${escape(loc(project.role))}</p>
+          <div class="project-actions"><button type="button" class="detail-button" data-project="${escape(project.id)}">${escape(tr('projectDetail'))}<span class="arrow" aria-hidden="true">↗</span></button>${(project.links || []).map(link => externalLink(link.url, loc(link.label))).join('')}</div>
+        </div>
+        <figure class="project-visual">
+          <button type="button" class="art-button" data-project="${escape(project.id)}" aria-label="${escape(loc(project.title))} — ${escape(tr('projectDetail'))}"><img src="${escape(safeUrl(project.image))}" alt="${escape(loc(project.title))} — ${escape(tr('artwork'))}" width="640" height="400" loading="${project.number === '01' ? 'eager' : 'lazy'}"></button>
+          <figcaption class="project-caption"><span class="project-tags">${project.tools.map(tool => `<span>${escape(tool)}</span>`).join('')}<span>${escape(project.platform)}</span></span><span class="sample-label">${project.sample ? escape(tr('sample')) : escape(project.year)}</span></figcaption>
+        </figure>
+      </article>`).join('');
+  }
+
+  function renderDocuments() {
+    document.querySelector('#documents-list').innerHTML = data.documents.map(doc => `
+      <article class="document-row">
+        <div class="document-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div><div class="document-type">${escape(doc.number)} / ${escape(doc.type)}${doc.sample ? `<span class="document-sample">(${escape(tr('sampleDoc'))})</span>` : ''}</div><h3>${escape(loc(doc.title))}</h3><p class="document-description">${escape(loc(doc.description))}</p></div>
+        <button type="button" class="document-button" data-document="${escape(doc.id)}"><span>${escape(tr('readDocument'))}</span><span aria-hidden="true">↗</span></button>
+      </article>`).join('');
+  }
+
+  function renderExperience() {
+    document.querySelector('.about-intro h3').innerHTML = `${escape(tr('hello'))} <span>kyb-9055</span><span>${escape(tr('helloEnding'))}</span>`;
+    document.querySelector('#experience-list').innerHTML = data.experience.map(item => `
+      <article class="experience-item"><div class="experience-period">${escape(item.period)}${item.sample ? ` · ${escape(tr('sampleExperience'))}` : ''}</div><h4>${escape(loc(item.title))}</h4><p class="experience-role">${escape(loc(item.role))}</p><p class="experience-description">${escape(loc(item.description))}</p></article>`).join('');
+    document.querySelector('.experience-note').hidden = !data.experience.some(item => item.sample);
+  }
+
+  function noteSections(sections) {
+    return sections.map(section => `<section class="note-section"><h3>${escape(loc(section.heading))}</h3><p>${escape(loc(section.body))}</p></section>`).join('');
+  }
+
+  function renderDetail() {
+    if (!currentDetail) return;
+    const isProject = currentDetail.type === 'project';
+    const item = (isProject ? data.projects : data.documents).find(item => item.id === currentDetail.id);
+    if (!item) return;
+    document.querySelector('#dialog-content').innerHTML = `
+      ${isProject ? `<img class="dialog-image" src="${escape(safeUrl(item.image))}" alt="${escape(loc(item.title))} — ${escape(tr('artwork'))}" width="640" height="400">` : `<p class="document-type">${escape(item.type)}</p>`}
+      <h2 class="dialog-title" id="detail-title">${escape(loc(item.title))}</h2>
+      <p class="dialog-description">${escape(loc(item.description))}</p>
+      ${item.sample ? `<p class="dialog-sample">${escape(tr(isProject ? 'sampleDetail' : 'sampleDocumentDetail'))}</p>` : ''}
+      ${isProject ? `<dl class="detail-metadata"><div><dt>${escape(tr('role'))}</dt><dd>${escape(loc(item.role))}</dd></div><div><dt>${escape(tr('tools'))}</dt><dd>${escape(item.tools.join(' / '))}</dd></div><div><dt>${escape(tr('platform'))}</dt><dd>${escape(item.platform)}</dd></div></dl>` : ''}
+      ${noteSections(isProject ? item.notes : item.sections)}
+      <div class="dialog-links">${isProject ? (item.links || []).map(link => externalLink(link.url, loc(link.label))).join('') : externalLink(item.url, tr('openDocument'))}</div>`;
+  }
+
+  function render() {
+    document.documentElement.lang = language;
+    document.title = `kyb-9055 — ${tr(page.titleKey)}`;
+    document.querySelector('meta[property="og:title"]').content = document.title;
+    document.querySelector('meta[property="og:url"]').content = `https://kyb-9055.github.io/${page.file}?lang=${language}`;
+    document.querySelector('meta[name="description"]').content = tr('description');
+    document.querySelector('meta[property="og:description"]').content = tr('description');
+    document.querySelectorAll('[data-i18n]').forEach(element => { element.textContent = tr(element.dataset.i18n); });
+    document.querySelectorAll('[data-i18n-aria]').forEach(element => { element.setAttribute('aria-label', tr(element.dataset.i18nAria)); });
+    document.querySelectorAll('[data-lang]').forEach(button => { button.setAttribute('aria-pressed', String(button.dataset.lang === language)); });
+    document.querySelector('.section-nav').setAttribute('aria-label', tr('navLabel'));
+    document.querySelector('.brand').setAttribute('aria-label', tr('home'));
+    document.querySelector('.sample-notice').hidden = !page.items.some(item => item.sample);
+    document.querySelectorAll('[data-page-link]').forEach(link => {
+      const targetPage = link.dataset.pageLink;
+      link.setAttribute('href', `./${pages[targetPage].file}?lang=${language}`);
+      if (!link.closest('.nav-links')) return;
+      const selected = targetPage === pageId;
+      link.classList.toggle('active', selected);
+      if (selected) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
+    page.render(); renderDetail();
+  }
+
+  function changeLanguage(next, updateUrl = true) {
+    if (!languages.includes(next)) return;
+    language = next;
+    try { localStorage.setItem(storageKey, language); } catch { /* Optional preference storage. */ }
+    if (updateUrl) {
+      try {
+        const url = new URL(location.href);
+        url.searchParams.set('lang', language);
+        history.replaceState(null, '', url);
+      } catch { /* Some browsers restrict history on file:// pages. */ }
+    }
+    render();
+    document.querySelector('#announcements').textContent = tr('languageChanged');
+  }
+
+  document.querySelector('.language-switch').addEventListener('click', event => {
+    const button = event.target.closest('[data-lang]');
+    if (button) changeLanguage(button.dataset.lang);
+  });
+  document.addEventListener('click', event => {
+    const trigger = event.target.closest('[data-project], [data-document]');
+    if (!trigger) return;
+    currentDetail = trigger.dataset.project ? { type: 'project', id: trigger.dataset.project } : { type: 'document', id: trigger.dataset.document };
+    renderDetail();
+    dialog.showModal();
+    dialog.scrollTop = 0;
+    document.body.classList.add('modal-open');
+  });
+  document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const rect = dialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+  });
+  dialog.addEventListener('close', () => { document.body.classList.remove('modal-open'); currentDetail = null; });
+  window.addEventListener('popstate', () => {
+    const next = new URLSearchParams(location.search).get('lang');
+    if (languages.includes(next)) changeLanguage(next, false);
+  });
+
+  // An old bookmarked section URL still leads to the matching standalone page.
+  const legacyPage = location.hash.slice(1);
+  if (pageId === 'games' && ['design', 'about'].includes(legacyPage)) {
+    location.replace(`./${pages[legacyPage].file}?lang=${language}`);
+    return;
+  }
+  window.addEventListener('pageshow', event => {
+    if (!event.persisted) return;
+    const next = new URLSearchParams(location.search).get('lang');
+    if (languages.includes(next)) language = next;
+    render();
+  });
+  render();
+})();
