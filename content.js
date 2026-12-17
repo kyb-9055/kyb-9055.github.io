@@ -6,6 +6,10 @@
  * links 예시: [{ label: { ko: '플레이', en: 'Play', ja: 'プレイ' }, url: 'https://...' }]
  * 문서 링크: url에 PDF 경로('./assets/documents/design.pdf')나 공개 URL을 넣으세요.
  */
+const portfolioNavigation = {
+  navGames: 'Game Project', navDesign: 'Design & Topics', navAbout: 'About'
+};
+
 window.PORTFOLIO = {
   defaultLanguage: 'ko',
   ui: {
@@ -13,7 +17,7 @@ window.PORTFOLIO = {
       pageTitle: 'kyb-9055 — 게임과 기획 포트폴리오', description: 'kyb-9055의 게임 개발, 게임 기획, 그리고 그 과정의 기록을 모은 포트폴리오입니다.',
       skip: '본문으로 건너뛰기', eyebrow: '독립적인 생각, 플레이 가능한 이야기',
       intro: '게임을 만들고, 경험을 설계합니다.\n작은 아이디어가 하나의 세계가 되기까지의 기록.',
-      navGames: '게임', navDesign: '기획과 기록', navAbout: '소개와 경력',
+      ...portfolioNavigation,
       sampleNotice: '현재 작품과 경력은 레이아웃 확인을 위한 예시입니다. 실제 작업물로 채워질 예정입니다.',
       gamesTitle: '만든 게임들', gamesAside: '아이디어를 플레이로', designTitle: '기획과 기록', designAside: '플레이 뒤에 있는 생각들', designIntro: '무엇을 만들고, 왜 그렇게 만드는지.\n게임의 규칙과 경험을 고민한 문서들을 모았습니다.',
       aboutTitle: '만드는 사람', hello: '안녕하세요,', helloEnding: '입니다.',
@@ -29,7 +33,7 @@ window.PORTFOLIO = {
       pageTitle: 'kyb-9055 — Games & Design Portfolio', description: 'A collection of games, design documents, and creative experiments by kyb-9055.',
       skip: 'Skip to content', eyebrow: 'Independent ideas. Playable stories.',
       intro: 'Making games. Designing experiences.\nA record of small ideas becoming worlds of their own.',
-      navGames: 'Games', navDesign: 'Design & notes', navAbout: 'About & experience',
+      ...portfolioNavigation,
       sampleNotice: 'Projects and experience are examples for this layout. Real work will find its home here soon.',
       gamesTitle: 'Selected games', gamesAside: 'FROM IDEAS TO PLAY', designTitle: 'Design & notes', designAside: 'THE THINKING BEHIND THE PLAY', designIntro: 'What to make, and why to make it.\nA collection of thoughts on game rules and player experiences.',
       aboutTitle: 'Behind the games', hello: 'Hello, I’m', helloEnding: '.',
@@ -45,7 +49,7 @@ window.PORTFOLIO = {
       pageTitle: 'kyb-9055 — ゲーム・企画ポートフォリオ', description: 'kyb-9055のゲーム開発、ゲーム企画、そして制作過程の記録を集めたポートフォリオです。',
       skip: '本文へスキップ', eyebrow: '自由な発想から、遊べる物語へ。',
       intro: 'ゲームをつくり、体験をデザインする。\n小さなアイデアが、ひとつの世界になるまでの記録。',
-      navGames: 'ゲーム', navDesign: '企画と記録', navAbout: '自己紹介・経歴',
+      ...portfolioNavigation,
       sampleNotice: '掲載中の作品・経歴はレイアウト確認用のサンプルです。今後、実際の内容に更新する予定です。',
       gamesTitle: 'つくったゲーム', gamesAside: 'アイデアを遊びに', designTitle: '企画と記録', designAside: '遊びの裏側にある考え', designIntro: '何をつくるか、なぜそうするのか。\nゲームのルールと体験について考えた記録です。',
       aboutTitle: 'つくる人', hello: 'こんにちは、', helloEnding: 'です。',
