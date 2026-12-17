@@ -2,6 +2,7 @@
 // to the preceding Korean post. Other lines, including Markdown headings, are text.
 function parseNotes(source) {
   const notes = [];
+  const ids = new Set();
   let note;
   let lang;
   let lines = [];
@@ -18,7 +19,13 @@ function parseNotes(source) {
     }
     finishBody();
     if (!header[1]) {
-      note = { category: {}, title: {}, body: {} };
+      // Assign links in file order so appending a new post keeps earlier URLs valid.
+      const slug = header[3].trim().normalize().toLowerCase().replace(/\s+/g, '-');
+      let id = slug;
+      let suffix = 2;
+      while (ids.has(id)) id = slug + '-' + suffix++;
+      ids.add(id);
+      note = { id, category: {}, title: {}, body: {} };
       notes.push(note);
     }
     lang = header[1] || 'ko';

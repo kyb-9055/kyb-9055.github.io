@@ -6,6 +6,7 @@
   const pages = {
     games: { file: 'index.html', titleKey: 'navGames', items: data.projects, render: renderProjects },
     design: { file: 'design.html', titleKey: 'navDesign', items: data.documents, render: renderDocuments },
+    notes: { file: 'notes.html', titleKey: 'notesTitle', render: renderNotes },
     about: { file: 'about.html', titleKey: 'navAbout', items: data.experience, render: renderExperience }
   };
   const pageId = document.body.dataset.page;
@@ -79,27 +80,66 @@
     renderNotes();
   }
 
+  function noteLanguage(note) {
+    return note.body[language] ? language : data.defaultLanguage;
+  }
+
+  function noteList(items) {
+    return items.map(note => {
+      const lang = noteLanguage(note);
+      const href = `./notes.html?lang=${language}&post=${encodeURIComponent(note.id)}`;
+      return `<li class="note-entry">
+        <span class="note-category" lang="${lang}">${escape(note.category[lang])}</span>
+        <a class="note-title" lang="${lang}" href="${escape(href)}">${escape(note.title[lang])}</a>
+        ${sampleMark()}
+      </li>`;
+    }).join('');
+  }
+
+  function sampleMark() {
+    return notes === data.sampleNotes ? `<span class="note-sample">${escape(tr('sampleNote'))}</span>` : '';
+  }
+
   function renderNotes() {
-    const list = document.querySelector('#notes-list');
-    if (!notes) {
-      list.textContent = tr('notesError');
+    if (pageId === 'design') {
+      const list = document.querySelector('#notes-list');
+      list.innerHTML = notes ? noteList(notes.slice(0, 5)) : `<li>${escape(tr('notesError'))}</li>`;
       return;
     }
-    const expanded = Array.from(list.children, row => row.open);
-    const sample = notes === data.sampleNotes;
-    list.innerHTML = notes.map((note, index) => {
-      const lang = note.body[language] ? language : data.defaultLanguage;
-      const paragraphs = note.body[lang].split(/\n\s*\n/).map(text => `<p>${escape(text)}</p>`).join('');
-      return `<details class="note-entry" ${expanded[index] ? 'open' : ''}>
-        <summary>
-          <span class="note-category" lang="${lang}">${escape(note.category[lang])}</span>
-          <span class="note-title" lang="${lang}">${escape(note.title[lang])}</span>
-          ${sample ? `<span class="note-sample">${escape(tr('sampleNote'))}</span>` : ''}
-          <span class="note-toggle" aria-hidden="true"></span>
-        </summary>
+
+    const container = document.querySelector('#notes-page');
+    const postId = new URLSearchParams(location.search).get('post');
+    const backUrl = postId ? `./notes.html?lang=${language}` : `./design.html?lang=${language}#notes`;
+    const backLabel = tr(postId ? 'notesTitle' : 'designTitle');
+    const back = `<a class="notes-link" href="${backUrl}"><span aria-hidden="true">←</span> ${escape(backLabel)}</a>`;
+    if (!notes) {
+      container.innerHTML = `${back}<p role="alert">${escape(tr('notesError'))}</p>`;
+      return;
+    }
+    if (!postId) {
+      container.innerHTML = `${back}<h1>${escape(tr('notesTitle'))}</h1>
+        <ul class="notes-list">${noteList(notes)}</ul>`;
+      return;
+    }
+    if (!notes.length) return; // Waiting for notes.txt on a direct visit.
+    const note = notes.find(entry => entry.id === postId);
+    if (!note) {
+      container.innerHTML = `${back}<h1>${escape(tr('noteMissing'))}</h1>`;
+      return;
+    }
+
+    const lang = noteLanguage(note);
+    const title = note.title[lang];
+    const paragraphs = note.body[lang].split(/\n\s*\n/).map(text => `<p>${escape(text)}</p>`).join('');
+    document.title = `${title} — kyb-9055`;
+    document.querySelector('meta[property="og:title"]').content = document.title;
+    document.querySelector('meta[property="og:url"]').content += '&post=' + encodeURIComponent(postId);
+    container.innerHTML = `${back}
+      <article class="note-article">
+        <div><span class="note-category" lang="${lang}">${escape(note.category[lang])}</span> ${sampleMark()}</div>
+        <h1 lang="${lang}">${escape(title)}</h1>
         <div class="note-body" lang="${lang}">${paragraphs}</div>
-      </details>`;
-    }).join('');
+      </article>`;
   }
 
   function renderExperience() {
@@ -140,14 +180,15 @@
     document.querySelectorAll('[data-lang]').forEach(button => { button.setAttribute('aria-pressed', String(button.dataset.lang === language)); });
     document.querySelector('.section-nav').setAttribute('aria-label', tr('navLabel'));
     document.querySelector('.brand').setAttribute('aria-label', tr('home'));
-    document.querySelector('.sample-notice').hidden = !page.items.some(item => item.sample);
+    const notice = document.querySelector('.sample-notice');
+    if (notice) notice.hidden = !page.items.some(item => item.sample);
     document.querySelectorAll('[data-page-link]').forEach(link => {
       const targetPage = link.dataset.pageLink;
       link.setAttribute('href', `./${pages[targetPage].file}?lang=${language}`);
       if (!link.closest('.nav-links')) return;
-      const selected = targetPage === pageId;
+      const selected = targetPage === (pageId === 'notes' ? 'design' : pageId);
       link.classList.toggle('active', selected);
-      if (selected) link.setAttribute('aria-current', 'page');
+      if (selected) link.setAttribute('aria-current', pageId === 'notes' ? 'location' : 'page');
       else link.removeAttribute('aria-current');
     });
     page.render(); renderDetail();
@@ -181,13 +222,13 @@
     dialog.scrollTop = 0;
     document.body.classList.add('modal-open');
   });
-  document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', event => {
+  document.querySelector('.dialog-close')?.addEventListener('click', () => dialog.close());
+  dialog?.addEventListener('click', event => {
     if (event.target !== dialog) return;
     const rect = dialog.getBoundingClientRect();
     if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
   });
-  dialog.addEventListener('close', () => { document.body.classList.remove('modal-open'); currentDetail = null; });
+  dialog?.addEventListener('close', () => { document.body.classList.remove('modal-open'); currentDetail = null; });
   window.addEventListener('popstate', () => {
     const next = new URLSearchParams(location.search).get('lang');
     if (languages.includes(next)) changeLanguage(next, false);
@@ -206,5 +247,5 @@
     render();
   });
   render();
-  if (pageId === 'design') loadNotes();
+  if (pageId === 'design' || pageId === 'notes') loadNotes();
 })();
