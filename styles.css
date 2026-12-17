@@ -5,7 +5,15 @@
 .nav-links a{white-space:nowrap}
 .project:last-child,.document-row:last-child{border-bottom:0}
 #about{padding-bottom:36px}
-#notes{margin:26px 0 46px}
+#notes{margin:32px 0 46px}
+#notes::before{
+  content:"";
+  display:block;
+  width:clamp(68px,12%,112px);
+  height:1px;
+  margin:0 auto 44px;
+  background:var(--accent);
+}
 .notes-list{list-style:none;margin:0;padding:0}
 .note-entry{
   display:grid;
@@ -39,7 +47,8 @@
 .note-body p{margin:0 0 1.2em;white-space:pre-wrap}
 .note-article :lang(ko){word-break:keep-all}
 @media(max-width:640px){
-  #notes{margin:22px 0 36px}
+  #notes{margin:24px 0 36px}
+  #notes::before{margin-bottom:34px}
   .note-entry{grid-template-columns:56px minmax(0,1fr) auto;gap:10px}
   .note-category{font-size:11px}
   .note-title{font-size:14px}

@@ -78,6 +78,10 @@
       notes = null;
     }
     renderNotes();
+    // The browser may have followed the fragment while the list was still empty.
+    if (pageId === 'design' && location.hash === '#notes') {
+      document.getElementById('notes').scrollIntoView({ behavior: 'instant', block: 'start' });
+    }
   }
 
   function noteLanguage(note) {

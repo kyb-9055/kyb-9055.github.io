@@ -149,6 +149,51 @@ window.PORTFOLIO = {
   ],
   sampleNotes: [
     {
+      id: 'sample-shortcut', category: { ko: '리뷰', en: 'Review', ja: 'レビュー' },
+      title: { ko: 'One More Delivery에서 가장 느린 지름길', en: 'The slowest shortcut in One More Delivery', ja: '『One More Delivery』で一番遅い近道' },
+      body: {
+        ko: '세 번째 배달에서 시장 골목을 발견했다. 지도에서는 두 블록을 통째로 건너뛸 수 있는 길이었다. 자신 있게 자전거를 꺾었다가 과일 상자를 두 번 들이받고 큰길보다 4초 늦게 도착했다.\n\n다음 판에도 그 골목으로 들어갔다. 이번에는 상자 사이를 빠져나가겠다는 오기가 생겼다. 다섯 번쯤 지나니 시장 입구의 빨간 천막이 보일 때부터 손이 먼저 브레이크를 잡았다.\n\n결국 큰길에서 세운 기록을 1초 앞당겼다. 배달료는 똑같았지만, 그날 가장 기분 좋은 1초였다.',
+        en: 'On my third delivery I spotted a shortcut through the market. On the map it shaved off two whole blocks. I swung my bike into the alley, hit two crates of fruit, and arrived four seconds later than usual.\n\nI took the alley again on the next run. I wanted to squeeze between those crates. By the fifth try my fingers were already on the brakes at the sight of the red awning.\n\nEventually I beat my best time on the main road by one second. The pay was the same. It was still the best second of the day.',
+        ja: '三件目の配達で市場の路地を見つけた。地図では二ブロックも省ける近道だ。勢いよく自転車で曲がったら、果物の木箱に二度ぶつかり、大通りを走るより四秒遅く着いた。\n\n次の回も路地に入った。どうしても木箱の間をすり抜けたくなった。五回目には、市場の赤い日よけが見えた途端、指が勝手にブレーキにかかっていた。\n\nようやく大通りで出した記録を一秒縮めた。報酬は同じだったけれど、その日いちばんうれしい一秒だった。'
+      }
+    },
+    {
+      id: 'sample-door', category: { ko: '개발 기록', en: 'Dev log', ja: '開発記録' },
+      title: { ko: '열리는 문과 열어 보고 싶은 문', en: 'A door worth opening', ja: '開くドアと、開けたくなるドア' },
+      body: {
+        ko: '테스트를 부탁한 친구가 복도 끝의 문을 세 번이나 그냥 지나쳤다. 손잡이에 흰 테두리를 두르고, 가까이 가면 조작 키가 뜨게 해 두었는데도 그랬다.\n\n“저 방은 청소 도구 넣는 데 아니야?”\n\n다음에는 문 밑으로 종이 한 장이 삐져나오게 했다. 친구는 종이에 뭐라고 적혀 있는지 보려고 문 앞에서 웅크리는 키를 찾았다. 아직 웅크리기 기능은 없는데, 이제는 만들어야 할 것 같다.',
+        en: 'A friend walked past the door at the end of the hall three times during a playtest. I’d outlined the handle in white and added a key prompt that appeared when you got close.\n\n“Isn’t that a broom closet?”\n\nFor the next test I left a sheet of paper sticking out from under the door. My friend tried to crouch to read it. The game doesn’t have a crouch button yet. I think it might need one.',
+        ja: 'テストを頼んだ友人が、廊下の突き当たりのドアを三度も素通りした。取っ手を白く縁取り、近づけば操作キーも表示されるようにしておいたのに。\n\n「あそこって掃除用具入れでしょ？」\n\n次のテストでは、ドアの下から紙が一枚はみ出すようにした。友人は文字を読もうと、ドアの前でしゃがもうとした。まだしゃがむ機能はない。そろそろ作ろうと思う。'
+      }
+    },
+    {
+      id: 'sample-laundry', category: { ko: '일상', en: 'Everyday life', ja: '日々のこと' },
+      title: { ko: '빨래방에서 보낸 마지막 1분', en: 'The last minute at the laundromat', ja: 'コインランドリーの最後の一分' },
+      body: {
+        ko: '건조기에 18분이 남았을 때는 책을 열두 쪽이나 읽었다. 남은 시간이 1분으로 바뀐 뒤로는 같은 문장만 세 번 읽었다.\n\n유리문 안에서 초록 양말이 한 바퀴 돌 때마다 숫자를 확인했다. 왠지 이번 바퀴가 마지막일 것 같았다.\n\n집에 와서 책을 펼쳤더니 주인공도 기차를 기다리는 중이었다. 그 사람은 아직도 승강장에 있다.',
+        en: 'With eighteen minutes left on the dryer, I read twelve pages. Once the display said one minute, I read the same sentence three times.\n\nEvery time a green sock went past the glass I checked the number. Surely this would be the last spin.\n\nWhen I opened the book at home, I remembered that the main character was waiting for a train. He’s still on the platform.',
+        ja: '乾燥機の残り時間が十八分のときは、本を十二ページも読めた。表示が残り一分に変わってからは、同じ一文を三度読んだ。\n\nガラスの向こうで緑の靴下が一周するたびに数字を確かめた。今度こそ最後の一周だと思った。\n\n帰宅して本を開くと、主人公もちょうど電車を待っているところだった。彼はまだホームにいる。'
+      }
+    },
+    {
+      id: 'sample-bookmark', category: { ko: '리뷰', en: 'Review', ja: 'レビュー' },
+      title: { ko: 'Between Pages에서 끝내 빼지 못한 책갈피', en: 'The bookmark I left in Between Pages', ja: '『Between Pages』で抜けなかったしおり' },
+      body: {
+        ko: '오래된 서점에서 편지의 주인을 찾는 동안 책갈피를 세 개 쓸 수 있다. 처음 두 개는 주소와 날짜가 나온 쪽에 꽂았다. 마지막 하나는 누군가 연필로 고양이를 그려 둔 요리책에 꽂았다.\n\n나중에 중요한 단서가 하나 더 나왔다. 책갈피가 모자라서 한참 고민하다 주소를 종이에 옮겨 적고 그쪽 책갈피를 뺐다.\n\n엔딩을 보고 다시 서점에 들렀다. 고양이는 여전히 거기 있었다. 다시 찾아갈 수 있어서 다행이었다.',
+        en: 'You get three bookmarks while searching an old bookshop for the owner of a letter. I used two to mark an address and a date. The third went into a cookbook where someone had pencilled a cat in the margin.\n\nWhen I found another clue, I spent a while deciding which bookmark to move. In the end I copied the address onto a scrap of paper and took that one out.\n\nAfter the credits I went back to the shop. The cat was still there. I was glad I knew where to look.',
+        ja: '古い書店で手紙の持ち主を探す間、しおりを三枚使える。二枚は住所と日付のページに挟んだ。最後の一枚は、余白に誰かが鉛筆で猫を描いた料理本に挟んだ。\n\nその後、大事な手がかりがもう一つ見つかった。どのしおりを抜くかしばらく迷い、結局、住所を紙に書き写してそこの一枚を抜いた。\n\nエンディングのあとで書店に戻った。猫はまだそこにいた。また会いに行けてよかった。'
+      }
+    },
+    {
+      id: 'sample-retry', category: { ko: '게임 기획', en: 'Game design', ja: 'ゲーム企画' },
+      title: { ko: '다시 시작 버튼을 누르기 전의 반 박자', en: 'A beat before the restart', ja: 'やり直す前の一拍' },
+      body: {
+        ko: '점프에 실패하면 곧바로 출발점으로 돌아가는 방을 만들었다. 열 번쯤 떨어지고 나서야 내가 발판에 못 미친 건지, 발판 끝에 머리를 부딪친 건지 모르겠다는 생각이 들었다.\n\n떨어질 때마다 점프를 시작한 자리에 발자국을 잠깐 남겨 봤다. 다음 점프에서는 발자국보다 한 걸음 더 가서 뛰었다. 이번에는 건너편에 닿았다.\n\n방을 통과하고 나서도 그 발자국이 눈에 밟혔다. 다음에는 열 번의 시도를 한꺼번에 남겨 보면 어떨까.',
+        en: 'I built a room that sent me straight back to the start after every missed jump. Ten falls in, I still couldn’t tell whether I was falling short or hitting my head on the far ledge.\n\nI left a footprint at the takeoff point for a few seconds after each fall. On my next attempt I took one more step past the print before jumping. I made it across.\n\nI kept thinking about that footprint after I cleared the room. What would it look like if I kept all ten attempts on screen?',
+        ja: 'ジャンプに失敗するとすぐにスタート地点へ戻る部屋を作った。十回ほど落ちたところで、距離が足りないのか、向こうの足場に頭をぶつけているのか、自分でも分からないことに気づいた。\n\n落ちたあと、踏み切った場所に数秒だけ足跡を残してみた。次は足跡より一歩先で跳んだ。今度は向こう岸に届いた。\n\n部屋を抜けてからも足跡のことが気になった。十回分の足跡を全部残したらどうなるだろう。'
+      }
+    },
+    {
       id: 'sample-last-light', category: { ko: '리뷰', en: 'Review', ja: 'レビュー' },
       title: { ko: 'The Last Light에서 자꾸 뒤를 돌아본 이유', en: 'Why I kept looking back in The Last Light', ja: '『The Last Light』で何度も振り返った理由' },
       body: {
