@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>노트 작성 — kyb-9055</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+    <link rel="stylesheet" href="./styles.css">
+    <style>
+      main{max-width:720px;margin:auto;padding:36px 22px 64px}
+      h1{font-size:25px;margin:26px 0 0}
+      form{border-block:1px solid var(--line);padding:20px 0;margin:24px 0}
+      label{display:block;font-weight:600}
+      input,textarea{display:block;width:100%;margin:5px 0 18px;font:400 16px/1.8 var(--sans);color:var(--ink)}
+      input:not([type=file]),textarea{background:#fffefa;border:1px solid var(--line);padding:8px 12px}
+      textarea{resize:vertical}
+      form button{background:var(--ink);color:var(--paper);border:0;padding:12px 18px;font-size:14px}
+      #status{color:var(--accent);margin-top:8px}
+      a{text-decoration:underline;text-underline-offset:4px}
+      ol{padding-left:1.4em}
+    </style>
+    <script src="./notes.js"></script>
+  </head>
+  <body>
+    <main>
+      <a href="./design.html?lang=ko#notes" target="_blank" rel="noopener">← 노트 목록</a>
+      <h1>노트 작성</h1>
+      <p>글을 직접 쓰거나 텍스트 파일을 불러오세요. 이 화면에서는 초안이 저장되거나 공개되지 않습니다.</p>
+      <form>
+        <label>분류
+          <input id="category" required list="categories" placeholder="게임 리뷰, 일상 등 자유롭게 입력">
+        </label>
+        <datalist id="categories"><option value="게임 리뷰"></option><option value="개발 기록"></option><option value="일상"></option></datalist>
+        <label>제목<input id="title" required></label>
+        <label>본문 파일 불러오기 (선택 사항)
+          <input id="file" type="file" accept=".txt,text/plain">
+        </label>
+        <label>본문<textarea id="body" required rows="10" placeholder="빈 줄로 문단을 구분하세요."></textarea></label>
+        <button type="submit">게시용 글 복사</button>
+        <div id="status" role="status"></div>
+        <textarea hidden id="output" readonly rows="6" aria-label="직접 복사할 글"></textarea>
+      </form>
+      <h2>GitHub에 게시하기</h2>
+      <ol>
+        <li>위에서 글을 복사한 뒤 <a href="https://github.com/kyb-9055/kyb-9055.github.io/edit/main/notes.txt" target="_blank" rel="noopener noreferrer">GitHub에서 notes.txt 열기 ↗</a>를 선택하세요.</li>
+        <li>기존 글을 그대로 두고 파일 맨 끝에 새 줄을 만든 다음 붙여 넣으세요.</li>
+        <li>저장소에 쓰기 권한이 있는 계정으로 <strong>Commit changes</strong>를 눌러 main에 저장하세요. 배포가 완료되면 새 글이 목록 맨 위에 표시됩니다.</li>
+      </ol>
+    </main>
+    <script>
+      const form = document.querySelector('form');
+      const { category, title, file, body, output } = form.elements;
+      const statusLine = document.querySelector('#status');
+      form.addEventListener('input', () => {
+        statusLine.textContent = '';
+        output.hidden = true;
+      });
+      file.addEventListener('change', async () => {
+        const selected = file.files[0];
+        if (!selected) return;
+        try {
+          const text = await selected.text();
+          if (body.value && !confirm('현재 본문을 파일 내용으로 바꿀까요?')) return;
+          body.value = text;
+          if (!title.value) title.value = selected.name.replace(/\.txt$/i, '');
+        } catch {
+          statusLine.textContent = '파일을 읽을 수 없습니다. 본문에 직접 붙여 넣어 주세요.';
+        } finally {
+          file.value = '';
+        }
+      });
+      form.addEventListener('submit', async event => {
+        event.preventDefault();
+        const text = `# [${category.value.trim()}] ${title.value.trim()}\n${body.value.trim()}`;
+        const posts = parseNotes(text);
+        if (posts.length !== 1 || posts[0].category.ko !== category.value.trim() ||
+            posts[0].body.ko !== body.value.trim() || posts[0].title.ko !== title.value.trim()) {
+          statusLine.textContent = '빈칸을 채우고 분류에서 ]를 빼 주세요. 본문의 # [분류] 형식은 새 글 제목으로 쓰입니다.';
+          return;
+        }
+        output.value = '\n\n' + text + '\n';
+        try {
+          await navigator.clipboard.writeText(output.value);
+          statusLine.textContent = '글을 복사했습니다. 아래 안내에 따라 GitHub에 붙여 넣으세요.';
+        } catch {
+          statusLine.textContent = '아래 글 전체를 복사한 뒤 GitHub에 붙여 넣으세요.';
+          output.hidden = false;
+          output.select();
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -27,6 +27,7 @@
   const urlLanguage = new URLSearchParams(location.search).get('lang');
   let language = languages.includes(urlLanguage) ? urlLanguage : languages.includes(savedLanguage) ? savedLanguage : data.defaultLanguage;
   let currentDetail = null;
+  let notes = [];
   const dialog = document.querySelector('#detail-dialog');
   const tr = key => data.ui[language][key];
   const loc = value => localized(value, language);
@@ -60,6 +61,45 @@
         <div><div class="document-type">${escape(doc.number)} / ${escape(doc.type)}${doc.sample ? `<span class="document-sample">(${escape(tr('sampleDoc'))})</span>` : ''}</div><h3>${escape(loc(doc.title))}</h3><p class="document-description">${escape(loc(doc.description))}</p></div>
         <button type="button" class="document-button" data-document="${escape(doc.id)}"><span>${escape(tr('readDocument'))}</span><span aria-hidden="true">↗</span></button>
       </article>`).join('');
+    renderNotes();
+  }
+
+  async function loadNotes() {
+    try {
+      // File previews have no HTTP server. The deployed site reads the author's text.
+      if (location.protocol !== 'file:') {
+        const response = await fetch('./notes.txt', { cache: 'no-cache' });
+        if (!response.ok) throw new Error('Failed to load notes');
+        notes = parseNotes(await response.text());
+      }
+      if (!notes.length) notes = data.sampleNotes;
+    } catch {
+      notes = null;
+    }
+    renderNotes();
+  }
+
+  function renderNotes() {
+    const list = document.querySelector('#notes-list');
+    if (!notes) {
+      list.textContent = tr('notesError');
+      return;
+    }
+    const expanded = Array.from(list.children, row => row.open);
+    const sample = notes === data.sampleNotes;
+    list.innerHTML = notes.map((note, index) => {
+      const lang = note.body[language] ? language : data.defaultLanguage;
+      const paragraphs = note.body[lang].split(/\n\s*\n/).map(text => `<p>${escape(text)}</p>`).join('');
+      return `<details class="note-entry" ${expanded[index] ? 'open' : ''}>
+        <summary>
+          <span class="note-category" lang="${lang}">${escape(note.category[lang])}</span>
+          <span class="note-title" lang="${lang}">${escape(note.title[lang])}</span>
+          ${sample ? `<span class="note-sample">${escape(tr('sampleNote'))}</span>` : ''}
+          <span class="note-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="note-body" lang="${lang}">${paragraphs}</div>
+      </details>`;
+    }).join('');
   }
 
   function renderExperience() {
@@ -166,4 +206,5 @@
     render();
   });
   render();
+  if (pageId === 'design') loadNotes();
 })();

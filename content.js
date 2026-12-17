@@ -1,5 +1,5 @@
 /*
- * 포트폴리오 콘텐츠 — 이 파일만 수정하면 세 언어에 반영됩니다.
+ * 포트폴리오 콘텐츠 — 기획서 아래의 글은 notes.txt에서 관리합니다.
  * ko: 한국어 / en: 영어 / ja: 일본어
  * 프로젝트 추가: projects의 항목을 복사하고 고유한 id를 지정하세요.
  * 실제 프로젝트로 바꾸면 sample: false로 설정하세요.
@@ -19,7 +19,8 @@ window.PORTFOLIO = {
       intro: '게임을 만들고, 경험을 설계합니다.\n작은 아이디어가 하나의 세계가 되기까지의 기록.',
       ...portfolioNavigation,
       sampleNotice: '현재 작품과 경력은 레이아웃 확인을 위한 예시입니다. 실제 작업물로 채워질 예정입니다.',
-      gamesTitle: '만든 게임들', gamesAside: '아이디어를 플레이로', designTitle: '기획과 기록', designAside: '플레이 뒤에 있는 생각들', designIntro: '무엇을 만들고, 왜 그렇게 만드는지.\n게임의 규칙과 경험을 고민한 문서들을 모았습니다.',
+      gamesTitle: '만든 게임들', gamesAside: '아이디어를 플레이로', designTitle: '기획서 및 노트', designIntro: '게임 기획서와 게임 리뷰, 다양한 주제의 글을 모았습니다.',
+      notesTitle: '노트', sampleNote: '예시', notesError: '노트를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.',
       aboutTitle: '만드는 사람', hello: '안녕하세요,', helloEnding: '입니다.',
       aboutCopy: '플레이하는 즐거움과 만드는 즐거움 사이에서.\n직접 개발한 게임과 기획, 그리고 배운 것들을 이곳에 차곡차곡 쌓아갑니다.',
       experienceTitle: '경력과 발자취', experienceNote: '실제 소속, 활동 기간, 담당 업무로 교체할 예시입니다.',
@@ -35,7 +36,8 @@ window.PORTFOLIO = {
       intro: 'Making games. Designing experiences.\nA record of small ideas becoming worlds of their own.',
       ...portfolioNavigation,
       sampleNotice: 'Projects and experience are examples for this layout. Real work will find its home here soon.',
-      gamesTitle: 'Selected games', gamesAside: 'FROM IDEAS TO PLAY', designTitle: 'Design & notes', designAside: 'THE THINKING BEHIND THE PLAY', designIntro: 'What to make, and why to make it.\nA collection of thoughts on game rules and player experiences.',
+      gamesTitle: 'Selected games', gamesAside: 'FROM IDEAS TO PLAY', designTitle: 'Design documents & notes', designIntro: 'Game design documents, reviews, and writing on other topics.',
+      notesTitle: 'Notes', sampleNote: 'Sample', notesError: 'Couldn’t load the notes. Please refresh the page in a moment.',
       aboutTitle: 'Behind the games', hello: 'Hello, I’m', helloEnding: '.',
       aboutCopy: 'Somewhere between the joy of playing and the joy of making.\nThis is a growing collection of my games, designs, and things learned along the way.',
       experienceTitle: 'EXPERIENCE & MILESTONES', experienceNote: 'Example entries to replace with actual teams, dates, and responsibilities.',
@@ -51,7 +53,8 @@ window.PORTFOLIO = {
       intro: 'ゲームをつくり、体験をデザインする。\n小さなアイデアが、ひとつの世界になるまでの記録。',
       ...portfolioNavigation,
       sampleNotice: '掲載中の作品・経歴はレイアウト確認用のサンプルです。今後、実際の内容に更新する予定です。',
-      gamesTitle: 'つくったゲーム', gamesAside: 'アイデアを遊びに', designTitle: '企画と記録', designAside: '遊びの裏側にある考え', designIntro: '何をつくるか、なぜそうするのか。\nゲームのルールと体験について考えた記録です。',
+      gamesTitle: 'つくったゲーム', gamesAside: 'アイデアを遊びに', designTitle: '企画書とノート', designIntro: 'ゲームの企画書やレビュー、さまざまなテーマの文章をまとめました。',
+      notesTitle: 'ノート', sampleNote: 'サンプル', notesError: 'ノートを読み込めませんでした。しばらくしてから再読み込みしてください。',
       aboutTitle: 'つくる人', hello: 'こんにちは、', helloEnding: 'です。',
       aboutCopy: '遊ぶ楽しさと、つくる楽しさのあいだで。\n開発したゲームや企画、そこから学んだことを少しずつ積み重ねています。',
       experienceTitle: '経歴とこれまでの歩み', experienceNote: '実際の所属・活動期間・担当業務に置き換えるためのサンプルです。',
@@ -139,6 +142,26 @@ window.PORTFOLIO = {
         { heading: { ko: '01. 잘된 점과 아쉬운 점', en: '01. What worked and what didn’t', ja: '01. うまくいったこと、課題' }, body: { ko: '목표와 실제 결과를 비교해 프로젝트를 돌아봅니다. 관찰한 사실, 그 원인, 다음에 시도할 방법을 구분해 구체적인 사례로 기록하세요.', en: 'Compare your goals with the actual outcome. Record concrete examples, separating observations, likely causes, and what you would try next.', ja: '目標と実際の成果を比較して振り返ります。観察した事実、原因、次に試したい方法を分け、具体例とともに記録してください。' } },
         { heading: { ko: '02. 다음 프로젝트에 가져갈 것', en: '02. What comes next', ja: '02. 次の作品に活かすこと' }, body: { ko: '더 빠르게 검증할 가설, 유지할 협업 방식, 바꾸고 싶은 개발 습관을 작성합니다. 결과물뿐 아니라 성장 과정이 드러나는 문서로 완성하세요.', en: 'List assumptions to validate earlier, collaboration habits to keep, and processes to change. Show your growth alongside the finished work.', ja: '早期に検証すべき仮説、続けたい協力方法、変えたい開発習慣をまとめます。成果物だけでなく、成長の過程も伝えてください。' } }
       ]
+    }
+  ],
+  sampleNotes: [
+    {
+      category: { ko: '게임 리뷰', en: 'Game review', ja: 'ゲームレビュー' },
+      title: { ko: 'The Last Light에서 자꾸 뒤를 돌아본 이유', en: 'Why I kept looking back in The Last Light', ja: '『The Last Light』で何度も振り返った理由' },
+      body: {
+        ko: '숲에 들어가서 처음 한 일은 방금 건넌 다리를 다시 비춰 보는 것이었다. 등불을 앞으로 돌리면 발밑의 널빤지가 하나씩 사라졌다. 다리가 사라진 걸까, 그냥 안 보이는 걸까?\n\n답을 확인하려고 뒷걸음질을 쳤다. 어둠 속에서도 나무가 삐걱거렸다. 그때부터는 눈앞의 빛만큼이나 발소리에 귀를 기울이게 됐다.\n\n아쉬운 건 뒤쪽 동굴이다. 바닥이 전부 돌이라 어디를 걸어도 똑같은 소리가 났다. 다리에서 배운 요령을 한 번 더 써 보고 싶었다.',
+        en: 'The first thing I did in the forest was turn my lantern back toward the bridge I’d just crossed. Every time I faced forward, the planks vanished one by one. Was the bridge gone, or could I just no longer see it?\n\nI took a step backward to find out. The wood creaked in the dark. From then on, I paid as much attention to my footsteps as I did to the light.\n\nI missed that sound in the caves. The entire floor was stone, so every step sounded the same. I wanted one more chance to use what the bridge had taught me.',
+        ja: '森に入って最初にしたのは、渡ったばかりの橋をもう一度照らすことだった。ランタンを前に向けると、足元の板が一枚ずつ消える。橋が消えたのか、見えなくなっただけなのか。\n\n確かめたくて一歩下がると、暗闇で木がきしんだ。それからは灯りを頼りにしながら、足音にも耳を澄ますようになった。\n\n少し惜しかったのは後半の洞窟だ。床がどこも石で、歩いても同じ音しかしない。橋で覚えたことをもう一度試してみたかった。'
+      }
+    },
+    {
+      category: { ko: '일상', en: 'Everyday life', ja: '日々のこと' },
+      title: { ko: '산책길에 그린 지도에는 빵집이 두 번 나온다', en: 'The bakery appears twice on my map', ja: '散歩の地図にパン屋が二度出てくる' },
+      body: {
+        ko: '친구에게 산책 코스를 알려 주려고 영수증 뒷면에 지도를 그렸다. 큰길에서 빵집을 끼고 돌고, 놀이터를 지나면 또 빵집이 나온다. 거기서 골목 하나만 더 가면 공원이다.\n\n“빵집이 두 군데나 있어?”\n\n같은 가게였다. 큰길 쪽에는 유리 진열장이, 골목 쪽에는 밀가루 포대가 쌓인 파란 뒷문이 있다. 내 머릿속에서는 두 풍경이 한 건물로 이어진 적이 없었다.',
+        en: 'I drew my walking route on the back of a receipt for a friend. Turn at the bakery on the main road, pass the playground, and there’s a bakery again. The park is one alley farther on.\n\n“There are two bakeries?”\n\nIt was the same shop. On the main road it had a glass display case. In the alley it had a blue door stacked high with sacks of flour. In my head, those two views had never belonged to the same building.',
+        ja: '友だちに散歩道を教えようと、レシートの裏に地図を描いた。大通りのパン屋を曲がり、遊び場を過ぎると、またパン屋がある。そこからもう一本先の路地に公園がある。\n\n「パン屋が二軒もあるの？」\n\n同じ店だった。大通りに面したガラスのショーケースと、路地に面した青い裏口の前に積まれた小麦粉の袋。頭の中で、この二つの風景が同じ建物につながったことはなかった。'
+      }
     }
   ],
   experience: [

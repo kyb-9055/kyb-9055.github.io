@@ -13,6 +13,7 @@
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
     <link rel="stylesheet" href="./styles.css">
     <script src="./content.js" defer></script>
+    <script src="./notes.js" defer></script>
     <script src="./app.js" defer></script>
   </head>
   <body data-page="design">
@@ -49,9 +50,13 @@
         <div class="sample-notice"><span class="notice-dot" aria-hidden="true"></span><p data-i18n="sampleNotice">현재 작품과 경력은 레이아웃 확인을 위한 예시입니다. 실제 작업물로 채워질 예정입니다.</p></div>
 
         <section id="design" class="portfolio-section" aria-labelledby="design-title">
-          <div class="section-heading"><div><span class="section-number">02 /</span><h2 id="design-title" data-i18n="designTitle">기획과 기록</h2></div><span class="section-aside" data-i18n="designAside">플레이 뒤에 있는 생각들</span></div>
-          <p class="section-description" data-i18n="designIntro">무엇을 만들고, 왜 그렇게 만드는지.<br>게임의 규칙과 경험을 고민한 문서들을 모았습니다.</p>
+          <div class="section-heading"><div><span class="section-number">02 /</span><h2 id="design-title" data-i18n="designTitle">기획서 및 노트</h2></div></div>
+          <p class="section-description" data-i18n="designIntro">게임 기획서와 게임 리뷰, 다양한 주제의 글을 모았습니다.</p>
           <div id="documents-list" class="documents-list"></div>
+          <section id="notes" aria-labelledby="notes-title">
+            <h3 id="notes-title" data-i18n="notesTitle">노트</h3>
+            <div id="notes-list"></div>
+          </section>
         </section>
 
       </main>
