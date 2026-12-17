@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" shape-rendering="crispEdges">
+<defs><pattern id="stars" width="97" height="83" patternUnits="userSpaceOnUse"><rect x="12" y="19" width="2" height="2" fill="#a3a3ad"/><rect x="67" y="57" width="3" height="2" fill="#777889"/><rect x="43" y="74" width="1" height="1" fill="#a9a79d"/></pattern><pattern id="dither" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#414958"/></pattern></defs>
+<rect width="640" height="400" fill="#252936"/><rect width="640" height="400" fill="url(#stars)"/><path d="M35 100h4v-5h2v5h5v2h-5v5h-2v-5h-4zM571 267h4v-5h2v5h5v2h-5v5h-2v-5h-4zM494 52h4v-4h2v4h4v2h-4v4h-2v-4h-4z" fill="#c9c3ae"/>
+<ellipse cx="327" cy="237" rx="220" ry="73" fill="none" stroke="#686b77" stroke-width="1" transform="rotate(-23 327 237)" shape-rendering="geometricPrecision"/>
+<path d="M276 127h102v13h37v21h22v30h13v80h-14v30h-23v20h-36v12H275v-13h-34v-20h-24v-31h-12v-81h13v-28h23v-20h35z" fill="#b6b395"/>
+<path d="M276 127h102v13h37v21h22v30h13v80h-14v30h-23v20h-36v12H275v-13h-34v-20h-24v-31h-12v-36h18v35h24v22h35v11h87v-13h31v-21h19v-71h-15v-32h-28v-20H276z" fill="#858c78"/>
+<path d="M265 145h78v14h-21v14h-20v21h-48v-14h-25v-19h36zM357 172h44v19h24v34h-35v19h-28v-20h-30v-28h25zM260 234h28v-17h31v17h19v28h-25v27h-45v-19h-28v-20h20z" fill="#667c73"/>
+<path d="M345 279h28v-14h33v25h-14v19h-47zM214 207h22v19h-22z" fill="#626f6a"/><path d="M276 136h57v5h-57zm-35 18h26v5h-26zm-20 31h14v5h-14z" fill="#d1caac"/>
+<g fill="#d1c8a8"><rect x="258" y="202" width="9" height="5"/><rect x="345" y="157" width="10" height="5"/><rect x="372" y="248" width="8" height="5"/><rect x="315" y="305" width="8" height="5"/></g>
+<path d="M310 127v-35h32v35" fill="#c5bfa0"/><path d="M304 93h44v-7h-8v-8h-28v8h-8z" fill="#9b705a"/><rect x="320" y="105" width="11" height="22" fill="#4f6260"/><rect x="335" y="99" width="5" height="8" fill="#e5d3a0"/><path d="M356 133v-20h6v20z" fill="#7a6551"/><path d="M346 116h26v-9h-7V96h-11v11h-8z" fill="#687d64"/>
+<path d="M192 263l-13 7-14-4-6 6 15 9 14 12 6-5-4-15z" fill="#d0c5a5"/><path d="M169 268l-12-4-8 5 13 8zM190 285l3 13-7 7-7-15z" fill="#a47e61"/><rect x="174" y="275" width="7" height="7" fill="#70848b"/>
+<path d="M502 179h19v6h6v20h-7v6h-19v-6h-7v-20h8z" fill="#73727a"/><path d="M502 180h13v6h-13zM497 190h8v8h-8z" fill="#959087"/>
+<text x="320" y="63" text-anchor="middle" font-family="Georgia,serif" font-size="38" letter-spacing="2" fill="#dfd9c1" shape-rendering="auto">Small Orbit</text><text x="320" y="87" text-anchor="middle" font-family="monospace" font-size="8" letter-spacing="3" fill="#a5a6ad" shape-rendering="auto">MAKE A LITTLE WORLD OF YOUR OWN.</text>
+<text x="24" y="379" font-family="monospace" font-size="8" letter-spacing="2" fill="#8f93a0" shape-rendering="auto">02 — CONCEPT ART</text><text x="615" y="379" text-anchor="end" font-family="monospace" font-size="8" letter-spacing="2" fill="#8f93a0" shape-rendering="auto">ORBIT / 001</text>
+</svg>
