@@ -95,13 +95,15 @@
       return `<li class="note-entry">
         <span class="note-category" lang="${lang}">${escape(note.category[lang])}</span>
         <a class="note-title" lang="${lang}" href="${escape(href)}">${escape(note.title[lang])}</a>
-        ${sampleMark()}
+        ${noteDate(note)}
       </li>`;
     }).join('');
   }
 
-  function sampleMark() {
-    return notes === data.sampleNotes ? `<span class="note-sample">${escape(tr('sampleNote'))}</span>` : '';
+  function noteDate(note) {
+    if (!validNoteDate(note.date)) return '';
+    const hint = notes === data.sampleNotes ? ` title="${escape(tr('sampleDate'))}"` : '';
+    return `<time class="note-date" datetime="${note.date}"${hint}>${note.date.replaceAll('-', '.')}</time>`;
   }
 
   function renderNotes() {
@@ -140,7 +142,7 @@
     document.querySelector('meta[property="og:url"]').content += '&post=' + encodeURIComponent(postId);
     container.innerHTML = `${back}
       <article class="note-article">
-        <div><span class="note-category" lang="${lang}">${escape(note.category[lang])}</span> ${sampleMark()}</div>
+        <div><span class="note-category" lang="${lang}">${escape(note.category[lang])}</span> ${noteDate(note)}</div>
         <h1 lang="${lang}">${escape(title)}</h1>
         <div class="note-body" lang="${lang}">${paragraphs}</div>
       </article>`;

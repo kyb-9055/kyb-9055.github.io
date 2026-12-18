@@ -19,12 +19,12 @@ window.PORTFOLIO = {
       intro: '게임을 만들고, 경험을 설계합니다.\n작은 아이디어가 하나의 세계가 되기까지의 기록.',
       ...portfolioNavigation,
       sampleNotice: '현재 작품과 경력은 레이아웃 확인을 위한 예시입니다. 실제 작업물로 채워질 예정입니다.',
-      gamesTitle: '만든 게임들', gamesAside: '아이디어를 플레이로', designTitle: '기획서 및 노트', designIntro: '게임 기획서와 게임 리뷰, 다양한 주제의 글을 모았습니다.',
-      recentNotes: '최근 글', viewAllNotes: '전체 글 보기', notesTitle: '전체 글 목록', sampleNote: '예시',
+      gamesTitle: '프로젝트들', gamesAside: '아이디어를 플레이로', designTitle: '기획서 및 노트', designIntro: '게임 기획서와 게임 리뷰, 다양한 주제의 글을 모았습니다.',
+      recentNotes: '최근 글', viewAllNotes: '전체 글 보기', notesTitle: '전체 글 목록', sampleDate: '예시 글의 임시 날짜',
       notesError: '글을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.', noteMissing: '글을 찾을 수 없습니다.',
-      aboutTitle: '만드는 사람', hello: '안녕하세요,', helloEnding: '입니다.',
+      aboutTitle: '프로필', hello: '안녕하세요,', helloEnding: '입니다.',
       aboutCopy: '플레이하는 즐거움과 만드는 즐거움 사이에서.\n직접 개발한 게임과 기획, 그리고 배운 것들을 이곳에 차곡차곡 쌓아갑니다.',
-      experienceTitle: '경력과 발자취', experienceNote: '실제 소속, 활동 기간, 담당 업무로 교체할 예시입니다.',
+      experienceTitle: '경력', experienceNote: '실제 소속, 활동 기간, 담당 업무로 교체할 예시입니다.',
       detailEyebrow: '작업 노트', close: '닫기', sample: '예시 프로젝트', sampleDoc: '예시 문서', sampleExperience: '예시',
       projectDetail: '프로젝트 살펴보기', readDocument: '문서 읽기', openDocument: '원본 문서 열기 ↗', role: '담당 역할', tools: '사용 기술', platform: '플랫폼',
       sampleDetail: '이 프로젝트는 포트폴리오 레이아웃을 위한 가상 예시입니다. 제목, 설명, 역할, 이미지와 링크를 실제 작업물로 교체하세요.',
@@ -37,12 +37,12 @@ window.PORTFOLIO = {
       intro: 'Making games. Designing experiences.\nA record of small ideas becoming worlds of their own.',
       ...portfolioNavigation,
       sampleNotice: 'Projects and experience are examples for this layout. Real work will find its home here soon.',
-      gamesTitle: 'Selected games', gamesAside: 'FROM IDEAS TO PLAY', designTitle: 'Design documents & notes', designIntro: 'Game design documents, reviews, and writing on other topics.',
-      recentNotes: 'Recent posts', viewAllNotes: 'View all posts', notesTitle: 'All posts', sampleNote: 'Sample',
+      gamesTitle: 'Projects', gamesAside: 'FROM IDEAS TO PLAY', designTitle: 'Design documents & notes', designIntro: 'Game design documents, reviews, and writing on other topics.',
+      recentNotes: 'Recent posts', viewAllNotes: 'View all posts', notesTitle: 'All posts', sampleDate: 'Illustrative date for a sample post',
       notesError: 'Couldn’t load the posts. Please refresh the page in a moment.', noteMissing: 'Post not found.',
-      aboutTitle: 'Behind the games', hello: 'Hello, I’m', helloEnding: '.',
+      aboutTitle: 'Profile', hello: 'Hello, I’m', helloEnding: '.',
       aboutCopy: 'Somewhere between the joy of playing and the joy of making.\nThis is a growing collection of my games, designs, and things learned along the way.',
-      experienceTitle: 'EXPERIENCE & MILESTONES', experienceNote: 'Example entries to replace with actual teams, dates, and responsibilities.',
+      experienceTitle: 'Experience', experienceNote: 'Example entries to replace with actual teams, dates, and responsibilities.',
       detailEyebrow: 'PROJECT NOTES', close: 'Close', sample: 'Sample project', sampleDoc: 'Sample document', sampleExperience: 'Sample',
       projectDetail: 'Explore project', readDocument: 'Read document', openDocument: 'Open original document ↗', role: 'Role', tools: 'Tools', platform: 'Platform',
       sampleDetail: 'This is a fictional project for the portfolio layout. Replace the title, description, role, artwork, and links with your own work.',
@@ -55,12 +55,12 @@ window.PORTFOLIO = {
       intro: 'ゲームをつくり、体験をデザインする。\n小さなアイデアが、ひとつの世界になるまでの記録。',
       ...portfolioNavigation,
       sampleNotice: '掲載中の作品・経歴はレイアウト確認用のサンプルです。今後、実際の内容に更新する予定です。',
-      gamesTitle: 'つくったゲーム', gamesAside: 'アイデアを遊びに', designTitle: '企画書とノート', designIntro: 'ゲームの企画書やレビュー、さまざまなテーマの文章をまとめました。',
-      recentNotes: '最近の記事', viewAllNotes: 'すべての記事を見る', notesTitle: '記事一覧', sampleNote: 'サンプル',
+      gamesTitle: 'プロジェクト', gamesAside: 'アイデアを遊びに', designTitle: '企画書とノート', designIntro: 'ゲームの企画書やレビュー、さまざまなテーマの文章をまとめました。',
+      recentNotes: '最近の記事', viewAllNotes: 'すべての記事を見る', notesTitle: '記事一覧', sampleDate: 'サンプル記事の仮の日付',
       notesError: '記事を読み込めませんでした。しばらくしてから再読み込みしてください。', noteMissing: '記事が見つかりません。',
-      aboutTitle: 'つくる人', hello: 'こんにちは、', helloEnding: 'です。',
+      aboutTitle: 'プロフィール', hello: 'こんにちは、', helloEnding: 'です。',
       aboutCopy: '遊ぶ楽しさと、つくる楽しさのあいだで。\n開発したゲームや企画、そこから学んだことを少しずつ積み重ねています。',
-      experienceTitle: '経歴とこれまでの歩み', experienceNote: '実際の所属・活動期間・担当業務に置き換えるためのサンプルです。',
+      experienceTitle: '経歴', experienceNote: '実際の所属・活動期間・担当業務に置き換えるためのサンプルです。',
       detailEyebrow: '制作ノート', close: '閉じる', sample: 'サンプル作品', sampleDoc: 'サンプル文書', sampleExperience: 'サンプル',
       projectDetail: 'プロジェクトを見る', readDocument: '文書を読む', openDocument: '元の文書を開く ↗', role: '担当', tools: '使用技術', platform: 'プラットフォーム',
       sampleDetail: 'このプロジェクトはレイアウト用の架空のサンプルです。タイトル、説明、担当、画像、リンクを実際の作品に置き換えてください。',
@@ -149,7 +149,7 @@ window.PORTFOLIO = {
   ],
   sampleNotes: [
     {
-      id: 'sample-shortcut', category: { ko: '리뷰', en: 'Review', ja: 'レビュー' },
+      id: 'sample-shortcut', date: '2026-12-17', category: { ko: '리뷰', en: 'Review', ja: 'レビュー' },
       title: { ko: 'One More Delivery에서 가장 느린 지름길', en: 'The slowest shortcut in One More Delivery', ja: '『One More Delivery』で一番遅い近道' },
       body: {
         ko: '세 번째 배달에서 시장 골목을 발견했다. 지도에서는 두 블록을 통째로 건너뛸 수 있는 길이었다. 자신 있게 자전거를 꺾었다가 과일 상자를 두 번 들이받고 큰길보다 4초 늦게 도착했다.\n\n다음 판에도 그 골목으로 들어갔다. 이번에는 상자 사이를 빠져나가겠다는 오기가 생겼다. 다섯 번쯤 지나니 시장 입구의 빨간 천막이 보일 때부터 손이 먼저 브레이크를 잡았다.\n\n결국 큰길에서 세운 기록을 1초 앞당겼다. 배달료는 똑같았지만, 그날 가장 기분 좋은 1초였다.',
@@ -158,7 +158,7 @@ window.PORTFOLIO = {
       }
     },
     {
-      id: 'sample-door', category: { ko: '개발 기록', en: 'Dev log', ja: '開発記録' },
+      id: 'sample-door', date: '2026-12-15', category: { ko: '개발 기록', en: 'Dev log', ja: '開発記録' },
       title: { ko: '열리는 문과 열어 보고 싶은 문', en: 'A door worth opening', ja: '開くドアと、開けたくなるドア' },
       body: {
         ko: '테스트를 부탁한 친구가 복도 끝의 문을 세 번이나 그냥 지나쳤다. 손잡이에 흰 테두리를 두르고, 가까이 가면 조작 키가 뜨게 해 두었는데도 그랬다.\n\n“저 방은 청소 도구 넣는 데 아니야?”\n\n다음에는 문 밑으로 종이 한 장이 삐져나오게 했다. 친구는 종이에 뭐라고 적혀 있는지 보려고 문 앞에서 웅크리는 키를 찾았다. 아직 웅크리기 기능은 없는데, 이제는 만들어야 할 것 같다.',
@@ -167,7 +167,7 @@ window.PORTFOLIO = {
       }
     },
     {
-      id: 'sample-laundry', category: { ko: '일상', en: 'Everyday life', ja: '日々のこと' },
+      id: 'sample-laundry', date: '2026-12-12', category: { ko: '일상', en: 'Everyday life', ja: '日々のこと' },
       title: { ko: '빨래방에서 보낸 마지막 1분', en: 'The last minute at the laundromat', ja: 'コインランドリーの最後の一分' },
       body: {
         ko: '건조기에 18분이 남았을 때는 책을 열두 쪽이나 읽었다. 남은 시간이 1분으로 바뀐 뒤로는 같은 문장만 세 번 읽었다.\n\n유리문 안에서 초록 양말이 한 바퀴 돌 때마다 숫자를 확인했다. 왠지 이번 바퀴가 마지막일 것 같았다.\n\n집에 와서 책을 펼쳤더니 주인공도 기차를 기다리는 중이었다. 그 사람은 아직도 승강장에 있다.',
@@ -176,7 +176,7 @@ window.PORTFOLIO = {
       }
     },
     {
-      id: 'sample-bookmark', category: { ko: '리뷰', en: 'Review', ja: 'レビュー' },
+      id: 'sample-bookmark', date: '2026-12-10', category: { ko: '리뷰', en: 'Review', ja: 'レビュー' },
       title: { ko: 'Between Pages에서 끝내 빼지 못한 책갈피', en: 'The bookmark I left in Between Pages', ja: '『Between Pages』で抜けなかったしおり' },
       body: {
         ko: '오래된 서점에서 편지의 주인을 찾는 동안 책갈피를 세 개 쓸 수 있다. 처음 두 개는 주소와 날짜가 나온 쪽에 꽂았다. 마지막 하나는 누군가 연필로 고양이를 그려 둔 요리책에 꽂았다.\n\n나중에 중요한 단서가 하나 더 나왔다. 책갈피가 모자라서 한참 고민하다 주소를 종이에 옮겨 적고 그쪽 책갈피를 뺐다.\n\n엔딩을 보고 다시 서점에 들렀다. 고양이는 여전히 거기 있었다. 다시 찾아갈 수 있어서 다행이었다.',
@@ -185,7 +185,7 @@ window.PORTFOLIO = {
       }
     },
     {
-      id: 'sample-retry', category: { ko: '게임 기획', en: 'Game design', ja: 'ゲーム企画' },
+      id: 'sample-retry', date: '2026-12-08', category: { ko: '게임 기획', en: 'Game design', ja: 'ゲーム企画' },
       title: { ko: '다시 시작 버튼을 누르기 전의 반 박자', en: 'A beat before the restart', ja: 'やり直す前の一拍' },
       body: {
         ko: '점프에 실패하면 곧바로 출발점으로 돌아가는 방을 만들었다. 열 번쯤 떨어지고 나서야 내가 발판에 못 미친 건지, 발판 끝에 머리를 부딪친 건지 모르겠다는 생각이 들었다.\n\n떨어질 때마다 점프를 시작한 자리에 발자국을 잠깐 남겨 봤다. 다음 점프에서는 발자국보다 한 걸음 더 가서 뛰었다. 이번에는 건너편에 닿았다.\n\n방을 통과하고 나서도 그 발자국이 눈에 밟혔다. 다음에는 열 번의 시도를 한꺼번에 남겨 보면 어떨까.',
@@ -194,7 +194,7 @@ window.PORTFOLIO = {
       }
     },
     {
-      id: 'sample-last-light', category: { ko: '리뷰', en: 'Review', ja: 'レビュー' },
+      id: 'sample-last-light', date: '2026-12-04', category: { ko: '리뷰', en: 'Review', ja: 'レビュー' },
       title: { ko: 'The Last Light에서 자꾸 뒤를 돌아본 이유', en: 'Why I kept looking back in The Last Light', ja: '『The Last Light』で何度も振り返った理由' },
       body: {
         ko: '숲에 들어가서 처음 한 일은 방금 건넌 다리를 다시 비춰 보는 것이었다. 등불을 앞으로 돌리면 발밑의 널빤지가 하나씩 사라졌다. 다리가 사라진 걸까, 그냥 안 보이는 걸까?\n\n답을 확인하려고 뒷걸음질을 쳤다. 어둠 속에서도 나무가 삐걱거렸다. 그때부터는 눈앞의 빛만큼이나 발소리에 귀를 기울이게 됐다.\n\n아쉬운 건 뒤쪽 동굴이다. 바닥이 전부 돌이라 어디를 걸어도 똑같은 소리가 났다. 다리에서 배운 요령을 한 번 더 써 보고 싶었다.',
@@ -203,7 +203,7 @@ window.PORTFOLIO = {
       }
     },
     {
-      id: 'sample-map', category: { ko: '일상', en: 'Everyday life', ja: '日々のこと' },
+      id: 'sample-map', date: '2026-12-01', category: { ko: '일상', en: 'Everyday life', ja: '日々のこと' },
       title: { ko: '산책길에 그린 지도에는 빵집이 두 번 나온다', en: 'The bakery appears twice on my map', ja: '散歩の地図にパン屋が二度出てくる' },
       body: {
         ko: '친구에게 산책 코스를 알려 주려고 영수증 뒷면에 지도를 그렸다. 큰길에서 빵집을 끼고 돌고, 놀이터를 지나면 또 빵집이 나온다. 거기서 골목 하나만 더 가면 공원이다.\n\n“빵집이 두 군데나 있어?”\n\n같은 가게였다. 큰길 쪽에는 유리 진열장이, 골목 쪽에는 밀가루 포대가 쌓인 파란 뒷문이 있다. 내 머릿속에서는 두 풍경이 한 건물로 이어진 적이 없었다.',
