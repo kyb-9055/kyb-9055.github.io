@@ -137,7 +137,7 @@
     const lang = noteLanguage(note);
     const title = note.title[lang];
     const paragraphs = note.body[lang].split(/\n\s*\n/).map(text => `<p>${escape(text)}</p>`).join('');
-    document.title = `${title} — kyb-9055`;
+    document.title = `${title} — kyb_portfolio`;
     document.querySelector('meta[property="og:title"]').content = document.title;
     document.querySelector('meta[property="og:url"]').content += '&post=' + encodeURIComponent(postId);
     container.innerHTML = `${back}
@@ -178,7 +178,7 @@
 
   function render() {
     document.documentElement.lang = language;
-    document.title = `kyb-9055 — ${tr(page.titleKey)}`;
+    document.title = `kyb_portfolio — ${tr(page.titleKey)}`;
     document.querySelector('meta[property="og:title"]').content = document.title;
     document.querySelector('meta[property="og:url"]').content = `https://kyb-9055.github.io/${page.file}?lang=${language}`;
     document.querySelector('meta[name="description"]').content = tr('description');

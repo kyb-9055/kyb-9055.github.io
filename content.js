@@ -14,7 +14,7 @@ window.PORTFOLIO = {
   defaultLanguage: 'ko',
   ui: {
     ko: {
-      pageTitle: 'kyb-9055 — 게임과 기획 포트폴리오', description: 'kyb-9055의 게임 개발, 게임 기획, 그리고 그 과정의 기록을 모은 포트폴리오입니다.',
+      pageTitle: 'kyb_portfolio — 게임과 기획 포트폴리오', description: 'kyb_portfolio의 게임 개발, 게임 기획, 그리고 그 과정의 기록을 모은 포트폴리오입니다.',
       skip: '본문으로 건너뛰기', eyebrow: '독립적인 생각, 플레이 가능한 이야기',
       intro: '게임을 만들고, 경험을 설계합니다.\n작은 아이디어가 하나의 세계가 되기까지의 기록.',
       ...portfolioNavigation,
@@ -22,18 +22,18 @@ window.PORTFOLIO = {
       gamesTitle: '프로젝트들', gamesAside: '아이디어를 플레이로', designTitle: '기획서 및 노트', designIntro: '게임 기획서와 게임 리뷰, 다양한 주제의 글을 모았습니다.',
       recentNotes: '최근 글', viewAllNotes: '전체 글 보기', notesTitle: '전체 글 목록', sampleDate: '예시 글의 임시 날짜',
       notesError: '글을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.', noteMissing: '글을 찾을 수 없습니다.',
-      aboutTitle: '프로필', aboutHeading: '기획한 규칙을 직접 만들어 봅니다.',
+      aboutTitle: '프로필',
       aboutLead: '예상을 뒤엎고, 익숙한 경험을 새로운 방식으로 전달하는 게임들을 제작하고 있습니다.',
-      aboutCopy: '‘열쇠를 돌리면 문 대신 방 전체가 돌아간다면?’ 같은 질문에서 기획을 시작합니다. 팀원들과 아이디어를 주고받으며 규칙을 정하고, 한 장면을 직접 구현합니다. 플레이어가 무엇을 먼저 시도하고 어디서 망설이는지 살펴 레벨과 기획서를 함께 다듬습니다.',
+      aboutCopy: '팀원들과 아이디어를 주고받으며 플레이어를 놀라게 할 순간을 그려 봅니다. 그 장면을 직접 구현한 뒤, 플레이어가 어디서 망설이고 어떤 선택을 하는지 살피며 게임의 규칙과 레벨을 다듬습니다.',
       experienceTitle: '경력',
       detailEyebrow: '작업 노트', close: '닫기', sample: '예시 프로젝트', sampleDoc: '예시 문서', sampleExperience: '가상 예시',
       projectDetail: '프로젝트 살펴보기', readDocument: '문서 읽기', openDocument: '원본 문서 열기 ↗', role: '담당 역할', tools: '사용 기술', platform: '플랫폼',
       sampleDetail: '이 프로젝트는 포트폴리오 레이아웃을 위한 가상 예시입니다. 제목, 설명, 역할, 이미지와 링크를 실제 작업물로 교체하세요.',
       sampleDocumentDetail: '이 문서는 구성 확인을 위한 예시입니다. 실제 기획 내용이나 PDF 링크로 교체할 수 있습니다.',
-      languageChanged: '언어가 한국어로 변경되었습니다.', artwork: '프로젝트 콘셉트 이미지', workNotes: '기획과 개발 노트', navLabel: '포트폴리오 섹션', home: 'kyb-9055 홈'
+      languageChanged: '언어가 한국어로 변경되었습니다.', artwork: '프로젝트 콘셉트 이미지', workNotes: '기획과 개발 노트', navLabel: '포트폴리오 섹션', home: 'kyb_portfolio 홈'
     },
     en: {
-      pageTitle: 'kyb-9055 — Games & Design Portfolio', description: 'A collection of games, design documents, and creative experiments by kyb-9055.',
+      pageTitle: 'kyb_portfolio — Games & Design Portfolio', description: 'A collection of games, design documents, and creative experiments by kyb_portfolio.',
       skip: 'Skip to content', eyebrow: 'Independent ideas. Playable stories.',
       intro: 'Making games. Designing experiences.\nA record of small ideas becoming worlds of their own.',
       ...portfolioNavigation,
@@ -41,18 +41,18 @@ window.PORTFOLIO = {
       gamesTitle: 'Projects', gamesAside: 'FROM IDEAS TO PLAY', designTitle: 'Design documents & notes', designIntro: 'Game design documents, reviews, and writing on other topics.',
       recentNotes: 'Recent posts', viewAllNotes: 'View all posts', notesTitle: 'All posts', sampleDate: 'Illustrative date for a sample post',
       notesError: 'Couldn’t load the posts. Please refresh the page in a moment.', noteMissing: 'Post not found.',
-      aboutTitle: 'Profile', aboutHeading: 'I prototype the rules I design.',
+      aboutTitle: 'Profile',
       aboutLead: 'I make games that upend expectations and give players a fresh way to experience the familiar.',
-      aboutCopy: 'I start with a question like “What if turning a key rotated the entire room instead of opening the door?” My teammates and I trade ideas and agree on the rules. I build a playable scene, watch what players try first and where they hesitate, then refine the level and update the design document.',
+      aboutCopy: 'My teammates and I trade ideas for moments that might surprise players. I build a playable version, then watch where players hesitate and what they choose to do. Those choices help me refine the rules and level design.',
       experienceTitle: 'Experience',
       detailEyebrow: 'PROJECT NOTES', close: 'Close', sample: 'Sample project', sampleDoc: 'Sample document', sampleExperience: 'Fictional example',
       projectDetail: 'Explore project', readDocument: 'Read document', openDocument: 'Open original document ↗', role: 'Role', tools: 'Tools', platform: 'Platform',
       sampleDetail: 'This is a fictional project for the portfolio layout. Replace the title, description, role, artwork, and links with your own work.',
       sampleDocumentDetail: 'This document is a layout example. Replace it with your design notes or a link to a PDF.',
-      languageChanged: 'Language changed to English.', artwork: 'project concept artwork', workNotes: 'DESIGN & DEVELOPMENT NOTES', navLabel: 'Portfolio sections', home: 'kyb-9055 home'
+      languageChanged: 'Language changed to English.', artwork: 'project concept artwork', workNotes: 'DESIGN & DEVELOPMENT NOTES', navLabel: 'Portfolio sections', home: 'kyb_portfolio home'
     },
     ja: {
-      pageTitle: 'kyb-9055 — ゲーム・企画ポートフォリオ', description: 'kyb-9055のゲーム開発、ゲーム企画、そして制作過程の記録を集めたポートフォリオです。',
+      pageTitle: 'kyb_portfolio — ゲーム・企画ポートフォリオ', description: 'kyb_portfolioのゲーム開発、ゲーム企画、そして制作過程の記録を集めたポートフォリオです。',
       skip: '本文へスキップ', eyebrow: '自由な発想から、遊べる物語へ。',
       intro: 'ゲームをつくり、体験をデザインする。\n小さなアイデアが、ひとつの世界になるまでの記録。',
       ...portfolioNavigation,
@@ -60,15 +60,15 @@ window.PORTFOLIO = {
       gamesTitle: 'プロジェクト', gamesAside: 'アイデアを遊びに', designTitle: '企画書とノート', designIntro: 'ゲームの企画書やレビュー、さまざまなテーマの文章をまとめました。',
       recentNotes: '最近の記事', viewAllNotes: 'すべての記事を見る', notesTitle: '記事一覧', sampleDate: 'サンプル記事の仮の日付',
       notesError: '記事を読み込めませんでした。しばらくしてから再読み込みしてください。', noteMissing: '記事が見つかりません。',
-      aboutTitle: 'プロフィール', aboutHeading: '考えたルールを自分の手で形にします。',
+      aboutTitle: 'プロフィール',
       aboutLead: '予想を裏切り、慣れ親しんだ体験を新しい形で楽しめるゲームを作っています。',
-      aboutCopy: '「鍵を回すと、扉が開く代わりに部屋全体が回転するとしたら？」そんな問いから企画を始めます。チームでアイデアを出し合ってルールを決め、まずは一場面を自分で実装します。プレイヤーが最初に何を試し、どこで迷うのかを観察し、レベルと企画書の両方を練り直します。',
+      aboutCopy: 'チームでアイデアを出し合い、プレイヤーが思わず驚くような瞬間を思い描きます。その場面を自分で実装し、プレイヤーがどこで迷い、何を選ぶのかを見ながら、ゲームのルールやレベルデザインを磨いていきます。',
       experienceTitle: '経歴',
       detailEyebrow: '制作ノート', close: '閉じる', sample: 'サンプル作品', sampleDoc: 'サンプル文書', sampleExperience: '架空の例',
       projectDetail: 'プロジェクトを見る', readDocument: '文書を読む', openDocument: '元の文書を開く ↗', role: '担当', tools: '使用技術', platform: 'プラットフォーム',
       sampleDetail: 'このプロジェクトはレイアウト用の架空のサンプルです。タイトル、説明、担当、画像、リンクを実際の作品に置き換えてください。',
       sampleDocumentDetail: 'この文書は構成確認用のサンプルです。実際の企画内容やPDFへのリンクに置き換えられます。',
-      languageChanged: '言語を日本語に変更しました。', artwork: 'コンセプト画像', workNotes: '企画・開発ノート', navLabel: 'ポートフォリオのセクション', home: 'kyb-9055 ホーム'
+      languageChanged: '言語を日本語に変更しました。', artwork: 'コンセプト画像', workNotes: '企画・開発ノート', navLabel: 'ポートフォリオのセクション', home: 'kyb_portfolio ホーム'
     }
   },
   projects: [
