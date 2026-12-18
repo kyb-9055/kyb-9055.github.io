@@ -149,10 +149,12 @@
   }
 
   function renderExperience() {
-    document.querySelector('.about-intro h3').innerHTML = `${escape(tr('hello'))} <span>kyb-9055</span><span>${escape(tr('helloEnding'))}</span>`;
     document.querySelector('#experience-list').innerHTML = data.experience.map(item => `
-      <article class="experience-item"><div class="experience-period">${escape(item.period)}${item.sample ? ` · ${escape(tr('sampleExperience'))}` : ''}</div><h4>${escape(loc(item.title))}</h4><p class="experience-role">${escape(loc(item.role))}</p><p class="experience-description">${escape(loc(item.description))}</p></article>`).join('');
-    document.querySelector('.experience-note').hidden = !data.experience.some(item => item.sample);
+      <article class="experience-item">
+        <div class="experience-period">${escape(item.period)}${item.sample ? ` <span class="sample-label">· ${escape(tr('sampleExperience'))}</span>` : ''}</div>
+        <h3>${escape(loc(item.title))} · ${escape(loc(item.role))}</h3>
+        <p class="experience-description">${escape(loc(item.description))}</p>
+      </article>`).join('');
   }
 
   function noteSections(sections) {

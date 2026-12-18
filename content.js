@@ -22,10 +22,11 @@ window.PORTFOLIO = {
       gamesTitle: '프로젝트들', gamesAside: '아이디어를 플레이로', designTitle: '기획서 및 노트', designIntro: '게임 기획서와 게임 리뷰, 다양한 주제의 글을 모았습니다.',
       recentNotes: '최근 글', viewAllNotes: '전체 글 보기', notesTitle: '전체 글 목록', sampleDate: '예시 글의 임시 날짜',
       notesError: '글을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.', noteMissing: '글을 찾을 수 없습니다.',
-      aboutTitle: '프로필', hello: '안녕하세요,', helloEnding: '입니다.',
-      aboutCopy: '플레이하는 즐거움과 만드는 즐거움 사이에서.\n직접 개발한 게임과 기획, 그리고 배운 것들을 이곳에 차곡차곡 쌓아갑니다.',
-      experienceTitle: '경력', experienceNote: '실제 소속, 활동 기간, 담당 업무로 교체할 예시입니다.',
-      detailEyebrow: '작업 노트', close: '닫기', sample: '예시 프로젝트', sampleDoc: '예시 문서', sampleExperience: '예시',
+      aboutTitle: '프로필', aboutHeading: '기획한 규칙을 직접 만들어 봅니다.',
+      aboutLead: '예상을 뒤엎고, 익숙한 경험을 새로운 방식으로 전달하는 게임들을 제작하고 있습니다.',
+      aboutCopy: '‘열쇠를 돌리면 문 대신 방 전체가 돌아간다면?’ 같은 질문에서 기획을 시작합니다. 팀원들과 아이디어를 주고받으며 규칙을 정하고, 한 장면을 직접 구현합니다. 플레이어가 무엇을 먼저 시도하고 어디서 망설이는지 살펴 레벨과 기획서를 함께 다듬습니다.',
+      experienceTitle: '경력',
+      detailEyebrow: '작업 노트', close: '닫기', sample: '예시 프로젝트', sampleDoc: '예시 문서', sampleExperience: '가상 예시',
       projectDetail: '프로젝트 살펴보기', readDocument: '문서 읽기', openDocument: '원본 문서 열기 ↗', role: '담당 역할', tools: '사용 기술', platform: '플랫폼',
       sampleDetail: '이 프로젝트는 포트폴리오 레이아웃을 위한 가상 예시입니다. 제목, 설명, 역할, 이미지와 링크를 실제 작업물로 교체하세요.',
       sampleDocumentDetail: '이 문서는 구성 확인을 위한 예시입니다. 실제 기획 내용이나 PDF 링크로 교체할 수 있습니다.',
@@ -40,10 +41,11 @@ window.PORTFOLIO = {
       gamesTitle: 'Projects', gamesAside: 'FROM IDEAS TO PLAY', designTitle: 'Design documents & notes', designIntro: 'Game design documents, reviews, and writing on other topics.',
       recentNotes: 'Recent posts', viewAllNotes: 'View all posts', notesTitle: 'All posts', sampleDate: 'Illustrative date for a sample post',
       notesError: 'Couldn’t load the posts. Please refresh the page in a moment.', noteMissing: 'Post not found.',
-      aboutTitle: 'Profile', hello: 'Hello, I’m', helloEnding: '.',
-      aboutCopy: 'Somewhere between the joy of playing and the joy of making.\nThis is a growing collection of my games, designs, and things learned along the way.',
-      experienceTitle: 'Experience', experienceNote: 'Example entries to replace with actual teams, dates, and responsibilities.',
-      detailEyebrow: 'PROJECT NOTES', close: 'Close', sample: 'Sample project', sampleDoc: 'Sample document', sampleExperience: 'Sample',
+      aboutTitle: 'Profile', aboutHeading: 'I prototype the rules I design.',
+      aboutLead: 'I make games that upend expectations and give players a fresh way to experience the familiar.',
+      aboutCopy: 'I start with a question like “What if turning a key rotated the entire room instead of opening the door?” My teammates and I trade ideas and agree on the rules. I build a playable scene, watch what players try first and where they hesitate, then refine the level and update the design document.',
+      experienceTitle: 'Experience',
+      detailEyebrow: 'PROJECT NOTES', close: 'Close', sample: 'Sample project', sampleDoc: 'Sample document', sampleExperience: 'Fictional example',
       projectDetail: 'Explore project', readDocument: 'Read document', openDocument: 'Open original document ↗', role: 'Role', tools: 'Tools', platform: 'Platform',
       sampleDetail: 'This is a fictional project for the portfolio layout. Replace the title, description, role, artwork, and links with your own work.',
       sampleDocumentDetail: 'This document is a layout example. Replace it with your design notes or a link to a PDF.',
@@ -58,10 +60,11 @@ window.PORTFOLIO = {
       gamesTitle: 'プロジェクト', gamesAside: 'アイデアを遊びに', designTitle: '企画書とノート', designIntro: 'ゲームの企画書やレビュー、さまざまなテーマの文章をまとめました。',
       recentNotes: '最近の記事', viewAllNotes: 'すべての記事を見る', notesTitle: '記事一覧', sampleDate: 'サンプル記事の仮の日付',
       notesError: '記事を読み込めませんでした。しばらくしてから再読み込みしてください。', noteMissing: '記事が見つかりません。',
-      aboutTitle: 'プロフィール', hello: 'こんにちは、', helloEnding: 'です。',
-      aboutCopy: '遊ぶ楽しさと、つくる楽しさのあいだで。\n開発したゲームや企画、そこから学んだことを少しずつ積み重ねています。',
-      experienceTitle: '経歴', experienceNote: '実際の所属・活動期間・担当業務に置き換えるためのサンプルです。',
-      detailEyebrow: '制作ノート', close: '閉じる', sample: 'サンプル作品', sampleDoc: 'サンプル文書', sampleExperience: 'サンプル',
+      aboutTitle: 'プロフィール', aboutHeading: '考えたルールを自分の手で形にします。',
+      aboutLead: '予想を裏切り、慣れ親しんだ体験を新しい形で楽しめるゲームを作っています。',
+      aboutCopy: '「鍵を回すと、扉が開く代わりに部屋全体が回転するとしたら？」そんな問いから企画を始めます。チームでアイデアを出し合ってルールを決め、まずは一場面を自分で実装します。プレイヤーが最初に何を試し、どこで迷うのかを観察し、レベルと企画書の両方を練り直します。',
+      experienceTitle: '経歴',
+      detailEyebrow: '制作ノート', close: '閉じる', sample: 'サンプル作品', sampleDoc: 'サンプル文書', sampleExperience: '架空の例',
       projectDetail: 'プロジェクトを見る', readDocument: '文書を読む', openDocument: '元の文書を開く ↗', role: '担当', tools: '使用技術', platform: 'プラットフォーム',
       sampleDetail: 'このプロジェクトはレイアウト用の架空のサンプルです。タイトル、説明、担当、画像、リンクを実際の作品に置き換えてください。',
       sampleDocumentDetail: 'この文書は構成確認用のサンプルです。実際の企画内容やPDFへのリンクに置き換えられます。',
@@ -213,8 +216,26 @@ window.PORTFOLIO = {
     }
   ],
   experience: [
-    { period: '20XX — 20XX', sample: true, title: { ko: '팀 프로젝트 / 스튜디오', en: 'Team project / Studio', ja: 'チーム制作 / スタジオ' }, role: { ko: '게임 개발 · 기획', en: 'Game development · Design', ja: 'ゲーム開発・企画' }, description: { ko: '소속과 담당 업무, 참여한 프로젝트와 기여 내용을 적는 공간입니다.', en: 'Add your team, responsibilities, projects, and contributions here.', ja: '所属、担当業務、参加作品、貢献した内容を記入する欄です。' } },
-    { period: '20XX — 20XX', sample: true, title: { ko: '개인 프로젝트 / 게임잼', en: 'Personal projects / Game jams', ja: '個人制作 / ゲームジャム' }, role: { ko: '기획부터 프로토타이핑까지', en: 'From concept to prototype', ja: '企画からプロトタイプまで' }, description: { ko: '개인 개발, 게임잼, 교육 등 실제 활동과 그 과정에서 얻은 경험을 소개하세요.', en: 'Introduce your independent work, game jams, education, and what you learned.', ja: '個人開発、ゲームジャム、学習などの実際の活動と、そこから得た経験を紹介してください。' } }
+    {
+      period: '20XX.03 – 20XX.09', sample: true,
+      title: { ko: '팀 스튜디오', en: 'Team Studio', ja: 'チームスタジオ' },
+      role: { ko: '게임 기획', en: 'Game design', ja: 'ゲーム企画' },
+      description: {
+        ko: '퍼즐의 난이도 순서를 정하고 개발팀과 첫 구간의 레벨을 조정했습니다.',
+        en: 'I arranged the puzzles by difficulty and worked with the development team to fine-tune the opening level.',
+        ja: 'パズルを難易度順に並べ、開発チームと一緒に序盤のレベルを調整しました。'
+      }
+    },
+    {
+      period: '20XX.01 – 20XX.02', sample: true,
+      title: { ko: '게임잼', en: 'Game jam', ja: 'ゲームジャム' },
+      role: { ko: '기획 및 프로그래밍', en: 'Design and programming', ja: '企画・プログラミング' },
+      description: {
+        ko: '팀원들과 배달 경로를 구상하고 자전거 조작과 시간 제한을 구현했습니다.',
+        en: 'I mapped out delivery routes with my teammates and implemented the bicycle controls and time limit.',
+        ja: 'チームで配達ルートを考え、自転車の操作と制限時間の仕組みを実装しました。'
+      }
+    }
   ]
 };
 
