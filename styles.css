@@ -38,6 +38,18 @@
 .notes-link:is(:hover,:focus-visible){text-decoration:underline}
 .notes-link span[aria-hidden]{font-size:17px;color:var(--accent)}
 .all-notes{margin:12px 0 0 120px}
+@media screen{
+  body[data-page="notes"]{
+    --paper:#000;
+    --ink:#fff;
+    --accent:var(--ink);
+    --muted:var(--ink);
+    --line:#888;
+  }
+  #notes-page .note-category{color:var(--ink)}
+  body[data-page="notes"] .skip-link{background:var(--paper);color:var(--ink)}
+  body[data-page="notes"] ::selection{background:var(--ink);color:var(--paper)}
+}
 #notes-page{max-width:720px;margin:32px auto 64px;overflow-wrap:anywhere}
 #notes-page h1{font-size:24px;line-height:1.5;letter-spacing:-.6px;margin:24px 0 20px}
 .note-article{margin:32px auto 0}

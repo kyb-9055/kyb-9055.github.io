@@ -182,7 +182,7 @@
     document.querySelectorAll('[data-i18n]').forEach(element => { element.textContent = tr(element.dataset.i18n); });
     document.querySelectorAll('[data-i18n-aria]').forEach(element => { element.setAttribute('aria-label', tr(element.dataset.i18nAria)); });
     document.querySelectorAll('[data-lang]').forEach(button => { button.setAttribute('aria-pressed', String(button.dataset.lang === language)); });
-    document.querySelector('.section-nav').setAttribute('aria-label', tr('navLabel'));
+    document.querySelector('.section-nav')?.setAttribute('aria-label', tr('navLabel'));
     document.querySelector('.brand').setAttribute('aria-label', tr('home'));
     const notice = document.querySelector('.sample-notice');
     if (notice) notice.hidden = !page.items.some(item => item.sample);
@@ -190,9 +190,9 @@
       const targetPage = link.dataset.pageLink;
       link.setAttribute('href', `./${pages[targetPage].file}?lang=${language}`);
       if (!link.closest('.nav-links')) return;
-      const selected = targetPage === (pageId === 'notes' ? 'design' : pageId);
+      const selected = targetPage === pageId;
       link.classList.toggle('active', selected);
-      if (selected) link.setAttribute('aria-current', pageId === 'notes' ? 'location' : 'page');
+      if (selected) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     });
     page.render(); renderDetail();
