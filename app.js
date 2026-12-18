@@ -148,6 +148,59 @@
       </article>`;
   }
 
+  function contactLink(field, value) {
+    if (field === 'phone') {
+      const number = value.replace(/[\s().-]/g, '');
+      if (/^\+?\d{7,15}$/.test(number)) return 'tel:' + number;
+    }
+    if (field === 'email' && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+      return 'mailto:' + encodeURIComponent(value).replace('%40', '@').replace(/%2B/g, '+');
+    }
+    return '';
+  }
+
+  async function loadProfileContact() {
+    const block = document.querySelector('.profile-contact');
+    const preview = new URLSearchParams(location.search).get('preview') === 'contact';
+    block.hidden = true;
+    let text;
+    if (preview) {
+      text = '이름: 홍길동\n전화번호: 010-XXXX-XXXX\n이메일: portfolio@example.com';
+    } else {
+      if (location.protocol === 'file:') return;
+      try {
+        const response = await fetch('./profile.txt', { cache: 'no-store' });
+        if (!response.ok) return;
+        text = await response.text();
+      } catch {
+        return; // The rest of the profile is available without contact details.
+      }
+    }
+
+    const fields = { 이름: 'name', 전화번호: 'phone', 이메일: 'email' };
+    const values = {};
+    for (const line of text.split(/\r?\n/)) {
+      const match = line.match(/^\s*(이름|전화번호|이메일)\s*[:：](.*)$/);
+      if (match) values[fields[match[1]]] = match[2].trim();
+    }
+    block.querySelector('.contact-preview').hidden = !preview;
+    for (const field of Object.values(fields)) {
+      const target = document.getElementById('contact-' + field);
+      const value = values[field] || '';
+      target.parentElement.hidden = !value;
+      target.textContent = value;
+      if (!value) continue;
+      const href = preview ? '' : contactLink(field, value);
+      if (href) {
+        const link = document.createElement('a');
+        link.href = href;
+        link.textContent = value;
+        target.replaceChildren(link);
+      }
+      block.hidden = false;
+    }
+  }
+
   function renderExperience() {
     document.querySelector('#experience-list').innerHTML = data.experience.map(item => `
       <article class="experience-item">
@@ -251,7 +304,9 @@
     const next = new URLSearchParams(location.search).get('lang');
     if (languages.includes(next)) language = next;
     render();
+    if (pageId === 'about') loadProfileContact();
   });
   render();
+  if (pageId === 'about') loadProfileContact();
   if (pageId === 'design' || pageId === 'notes') loadNotes();
 })();

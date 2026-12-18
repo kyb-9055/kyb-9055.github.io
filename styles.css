@@ -114,6 +114,15 @@
 .about-grid .section-heading{margin-bottom:20px}
 .about-grid h3{font-size:15px;line-height:1.7;font-weight:600;margin:0 0 6px}
 .about-intro .section-heading>div{align-items:center;gap:10px}
+.profile-contact{border-bottom:1px solid var(--line);padding-bottom:17px;margin:0 0 20px}
+.contact-preview{font-size:12px;color:var(--accent);margin-bottom:7px}
+.profile-contact dl{display:grid;gap:5px;margin:0}
+.profile-contact dl>div{display:grid;grid-template-columns:5.5em minmax(0,1fr);align-items:baseline;gap:8px}
+.profile-contact dt{font-size:12px;color:var(--muted)}
+.profile-contact dd{margin:0;line-height:1.7;overflow-wrap:anywhere}
+#contact-name{font-weight:600;font-size:16px}
+.profile-contact a{color:var(--accent);text-decoration-color:var(--line);text-underline-offset:4px}
+.profile-contact a:is(:hover,:focus-visible){text-decoration-color:currentColor}
 .about-intro p{font-size:14px;line-height:1.9;margin:0;text-wrap:pretty}
 .about-intro p strong,.about-intro p span{display:block}
 .about-intro p strong{font-size:16px;line-height:1.65;letter-spacing:-.35px;text-wrap:balance;margin-bottom:5px}

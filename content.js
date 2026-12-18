@@ -1,5 +1,5 @@
 /*
- * 포트폴리오 콘텐츠 — 기획서 아래의 글은 notes.txt에서 관리합니다.
+ * 프로필 연락처는 profile.txt에서, 기획서 아래의 글은 notes.txt에서 관리합니다.
  * ko: 한국어 / en: 영어 / ja: 일본어
  * 프로젝트 추가: projects의 항목을 복사하고 고유한 id를 지정하세요.
  * 실제 프로젝트로 바꾸면 sample: false로 설정하세요.
@@ -21,6 +21,7 @@ window.PORTFOLIO = {
       recentNotes: '최근 글', viewAllNotes: '전체 글 보기', notesTitle: '전체 글 목록', sampleDate: '예시 글의 임시 날짜',
       notesError: '글을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.', noteMissing: '글을 찾을 수 없습니다.',
       aboutTitle: '프로필',
+      contactName: '이름', contactPhone: '전화번호', contactEmail: '이메일', contactPreview: '연락처 표시 예시',
       aboutLead: '익숙함 속의 낯섦으로 플레이어의 몰입을 이끄는 기획자.',
       aboutSystems: '감각적인 아이디어들을 체계적인 시스템으로 구현합니다.',
       aboutTeam: '여러 게임잼과 프로젝트를 통해 팀과 함께 만드는 방향성과 경험들을 쌓아왔습니다.',
@@ -40,6 +41,7 @@ window.PORTFOLIO = {
       recentNotes: 'Recent posts', viewAllNotes: 'View all posts', notesTitle: 'All posts', sampleDate: 'Illustrative date for a sample post',
       notesError: 'Couldn’t load the posts. Please refresh the page in a moment.', noteMissing: 'Post not found.',
       aboutTitle: 'Profile',
+      contactName: 'Name', contactPhone: 'Phone', contactEmail: 'Email', contactPreview: 'Sample contact details',
       aboutLead: 'I’m a game designer who draws players in with unexpected twists on the familiar.',
       aboutSystems: 'I turn intuitive ideas into well-structured game systems.',
       aboutTeam: 'Through game jams and other projects, I’ve learned how to shape a shared creative direction with a team.',
@@ -59,6 +61,7 @@ window.PORTFOLIO = {
       recentNotes: '最近の記事', viewAllNotes: 'すべての記事を見る', notesTitle: '記事一覧', sampleDate: 'サンプル記事の仮の日付',
       notesError: '記事を読み込めませんでした。しばらくしてから再読み込みしてください。', noteMissing: '記事が見つかりません。',
       aboutTitle: 'プロフィール',
+      contactName: '名前', contactPhone: '電話番号', contactEmail: 'メール', contactPreview: '連絡先の表示例',
       aboutLead: '慣れ親しんだものに意外性を加え、プレイヤーを引き込むゲームプランナー。',
       aboutSystems: '感性から生まれたアイデアを、体系的なゲームシステムに落とし込みます。',
       aboutTeam: 'さまざまなゲームジャムやプロジェクトで、チームとともに作品の方向性を探り、形にしてきました。',
