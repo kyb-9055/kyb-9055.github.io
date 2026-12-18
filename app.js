@@ -4,10 +4,10 @@
   const languages = ['ko', 'en', 'ja'];
   const storageKey = 'kyb-9055-language';
   const pages = {
-    games: { file: 'index.html', titleKey: 'navGames', items: data.projects, render: renderProjects },
-    design: { file: 'design.html', titleKey: 'navDesign', items: data.documents, render: renderDocuments },
+    games: { file: 'index.html', titleKey: 'navGames', render: renderProjects },
+    design: { file: 'design.html', titleKey: 'navDesign', render: renderDocuments },
     notes: { file: 'notes.html', titleKey: 'notesTitle', render: renderNotes },
-    about: { file: 'about.html', titleKey: 'navAbout', items: data.experience, render: renderExperience }
+    about: { file: 'about.html', titleKey: 'navAbout', render: renderExperience }
   };
   const pageId = document.body.dataset.page;
   const page = pages[pageId] || pages.games;
@@ -42,7 +42,7 @@
       <article class="project" id="project-${escape(project.id)}">
         <div class="project-info">
           <div class="project-meta"><span class="project-number">${escape(project.number)}</span><span class="meta-dot" aria-hidden="true"></span><span>${escape(loc(project.genre))}</span></div>
-          <h3>${escape(loc(project.title))}</h3>
+          <h2>${escape(loc(project.title))}</h2>
           <p class="project-subtitle">${escape(loc(project.subtitle))}</p>
           <p class="project-description">${escape(loc(project.description))}</p>
           <p class="project-role">${escape(loc(project.role))}</p>
@@ -59,7 +59,7 @@
     document.querySelector('#documents-list').innerHTML = data.documents.map(doc => `
       <article class="document-row">
         <div class="document-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <div><div class="document-type">${escape(doc.number)} / ${escape(doc.type)}${doc.sample ? `<span class="document-sample">(${escape(tr('sampleDoc'))})</span>` : ''}</div><h3>${escape(loc(doc.title))}</h3><p class="document-description">${escape(loc(doc.description))}</p></div>
+        <div><div class="document-type">${escape(doc.number)} / ${escape(doc.type)}${doc.sample ? `<span class="document-sample">(${escape(tr('sampleDoc'))})</span>` : ''}</div><h2>${escape(loc(doc.title))}</h2><p class="document-description">${escape(loc(doc.description))}</p></div>
         <button type="button" class="document-button" data-document="${escape(doc.id)}"><span>${escape(tr('readDocument'))}</span><span aria-hidden="true">↗</span></button>
       </article>`).join('');
     renderNotes();
@@ -188,8 +188,6 @@
     document.querySelectorAll('[data-lang]').forEach(button => { button.setAttribute('aria-pressed', String(button.dataset.lang === language)); });
     document.querySelector('.section-nav')?.setAttribute('aria-label', tr('navLabel'));
     document.querySelector('.brand').setAttribute('aria-label', tr('home'));
-    const notice = document.querySelector('.sample-notice');
-    if (notice) notice.hidden = !page.items.some(item => item.sample);
     document.querySelectorAll('[data-page-link]').forEach(link => {
       const targetPage = link.dataset.pageLink;
       link.setAttribute('href', `./${pages[targetPage].file}?lang=${language}`);
